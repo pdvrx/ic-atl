@@ -6,7 +6,7 @@
    "documentos": 32,
    "trechos": 779,
    "atividades": 235,
-   "eventos_congresso": 280,
+   "eventos_congresso": 282,
    "paragrafos_mensagens": 1281,
    "normas": 64
   }
@@ -1157,7 +1157,7 @@
    "participantes": 700,
    "povos": 121,
    "notas": [
-    "mobilizacao"
+    "sem_numero"
    ],
    "documentos": [
     {
@@ -1240,7 +1240,7 @@
    "participantes": null,
    "povos": null,
    "notas": [
-    "mobilizacao"
+    "sem_numero"
    ],
    "documentos": [
     {
@@ -2244,7 +2244,7 @@
    },
    "executivo": {
     "acampamento": 15,
-    "fora_atl": 113,
+    "fora_atl": 112,
     "fora_controle": 33,
     "dias_atl": 9,
     "dias_controle": 9
@@ -2354,9 +2354,9 @@
     }
    },
    "executivo": {
-    "acampamento": 23,
-    "fora_atl": 90,
-    "fora_controle": 44,
+    "acampamento": 22,
+    "fora_atl": 89,
+    "fora_controle": 43,
     "dias_atl": 9,
     "dias_controle": 9
    },
@@ -2371,16 +2371,14 @@
    "ano": 2026,
    "numero": 22,
    "tema_edicao": "Nosso futuro não está à venda: a resposta somos nós",
-   "inicio": "2026-04-06",
-   "fim": "2026-04-10",
+   "inicio": "2026-04-05",
+   "fim": "2026-04-11",
    "modalidade": "presencial",
    "local": "Brasília-DF",
    "governo": "Lula III",
    "participantes": 7000,
    "povos": null,
-   "notas": [
-    "datas_provisorias"
-   ],
+   "notas": [],
    "documentos": [
     {
      "id": "ATL2026_D01",
@@ -2456,10 +2454,10 @@
    "programacao": null,
    "executivo": {
     "acampamento": 22,
-    "fora_atl": 54,
-    "fora_controle": 11,
-    "dias_atl": 6,
-    "dias_controle": 6
+    "fora_atl": 56,
+    "fora_controle": 10,
+    "dias_atl": 7,
+    "dias_controle": 7
    },
    "congresso": {
     "interlocucao_atl": 2,
@@ -2923,35 +2921,35 @@
   },
   {
    "id": "2023_2026",
-   "acampamento": 75,
+   "acampamento": 74,
    "fora_atl": 304,
-   "fora_controle": 108
+   "fora_controle": 106
   }
  ],
  "executivo_razao": {
-  "valor": 2.8,
+  "valor": 2.9,
   "ic_inf": 1.9,
-  "ic_sup": 4.2,
+  "ic_sup": 4.4,
   "periodo": "2023_2026"
  },
  "executivo_quem": {
   "fora_atl": {
    "org": 122,
-   "povo": 188,
+   "povo": 189,
    "nao_diz": 28,
    "n": 304
   },
   "fora_controle": {
-   "org": 36,
-   "povo": 71,
+   "org": 35,
+   "povo": 70,
    "nao_diz": 8,
-   "n": 108
+   "n": 106
   },
   "acampamento": {
    "org": 15,
    "povo": 10,
-   "nao_diz": 50,
-   "n": 75
+   "nao_diz": 49,
+   "n": 74
   }
  },
  "congresso_total": {

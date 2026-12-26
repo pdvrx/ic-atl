@@ -20,7 +20,7 @@ sobre_ler: `<ul><li><strong>Semana comum, ou controle:</strong> um período pró
 
 geral_t: `Visão geral`,
 geral_sub: `O tamanho dos bancos de dados e as edições do ATL, uma ficha para cada ano. Clique em uma edição para ver seus documentos, sua programação e seus registros.`,
-geral_nota: `A chave é o ano, porque a numeração oficial das edições varia entre os próprios documentos. Está em aberto se as mobilizações nacionais de 2013 e 2014 contam como edições do ATL. O tema que lidera é o tema principal de mais trechos nos documentos do ano, sem contar os trechos “Sem tema”; em caso de empate, a ficha mostra todos os temas empatados.`,
+geral_nota: `A chave é o ano, porque a numeração oficial das edições varia entre os próprios documentos. As edições de 2013 e 2014 aparecem sem número, porque a Apib não informa o número delas. O tema que lidera é o tema principal de mais trechos nos documentos do ano, sem contar os trechos “Sem tema”; em caso de empate, a ficha mostra todos os temas empatados.`,
 
 pede_t: `O que o ATL pede`,
 pede_sub: `Os documentos finais, cartas, declarações e manifestos do ATL, de 2004 a 2026, divididos em trechos. Cada trecho é um parágrafo ou um item de lista e recebeu um tema, um destinatário, uma etapa e um tom.`,
@@ -48,13 +48,13 @@ programacao_nota: `A fonte é a programação divulgada: mostra o que estava pre
 
 executivo_t: `Encontros com o executivo federal`,
 executivo_sub: `Encontros entre autoridades do governo federal e o movimento indígena registrados nas agendas públicas: no acampamento e fora dele, na semana do ATL e em uma semana comum.`,
-executivo_nota: `As agendas são preenchidas pelas próprias autoridades, e um encontro não registrado não aparece aqui. Só há fonte desde 2019, mais completa a partir de 2022; a Funai só aparece nela a partir de outubro de 2022. Por isso, compare a semana do ATL com a semana comum do mesmo período, e não um governo com outro. A semana comum fica quatro semanas antes (cinco em 2024, para evitar feriado) e tem o mesmo número de dias úteis. Uma reunião com várias autoridades conta uma vez. Dos 487 encontros de 2023 a 2026, 5 são de órgãos estaduais (Espírito Santo e Rondônia) que aparecem na mesma fonte; eles ainda estão na contagem. Indígenas em cargo público contam como autoridades, não como movimento. Não some estes números aos do Congresso.`,
+executivo_nota: `As agendas são preenchidas pelas próprias autoridades, e um encontro não registrado não aparece aqui. Só há fonte desde 2019, mais completa a partir de 2022; a Funai só aparece nela a partir de outubro de 2022. Por isso, compare a semana do ATL com a semana comum do mesmo período, e não um governo com outro. A semana comum fica quatro semanas antes (cinco em 2024, para evitar feriado) e tem o mesmo número de dias úteis. Uma reunião com várias autoridades conta uma vez. Só contam órgãos federais: ficaram de fora 5 encontros de órgãos estaduais (Espírito Santo e Rondônia) que aparecem na mesma fonte. Indígenas em cargo público contam como autoridades, não como movimento. Não some estes números aos do Congresso.`,
 executivo_quem_t: `Quem é recebido`,
 executivo_quem_sub: `Se o registro cita uma organização indígena, um povo, comunidade ou liderança, ou se não diz quem estava presente. Dados de 2023 a 2026. O mesmo encontro pode citar organização e povo, então as categorias não somam 100%. São os mesmos encontros dos gráficos anteriores, somadas as quatro edições.`,
 
 congresso_t: `Atividades do Congresso`,
 congresso_sub: `Atividades oficiais da Câmara e do Senado na semana do ATL e em um período de controle. Interlocução é a atividade que lista lideranças ou organizações indígenas entre os participantes; deliberação é a que trata de uma norma da lista da pesquisa, em geral citada pelo ATL, sem registro do movimento.`,
-congresso_nota: `O controle é um período próximo, no mesmo mês, antes ou depois do ATL, e pode ter outro número de dias úteis. Por isso, compare a direção, não o tamanho exato. As fontes do Senado ficaram mais completas em 2012 (comissões) e em 2015 (plenário). Algumas atividades constam como canceladas ou não realizadas e estão na contagem: na semana do ATL, 2 das 33 de interlocução e 5 das 30 de deliberação; no controle, 2 das 33 de deliberação. As edições de 2010 e 2012 não foram em Brasília. Uma atividade do Congresso não é o mesmo que um encontro com o executivo: não some os dois. O banco tem 280 atividades, e só 102 entram aqui: ficam de fora as edições virtuais, as sessões sobre o próprio ATL e as atividades que tratam de povos indígenas sem o movimento nem uma norma da lista, entre outras.`,
+congresso_nota: `O controle é um período próximo, no mesmo mês, antes ou depois do ATL, e pode ter outro número de dias úteis. Por isso, compare a direção, não o tamanho exato. As fontes do Senado ficaram mais completas em 2012 (comissões) e em 2015 (plenário). Algumas atividades constam como canceladas ou não realizadas e estão na contagem: na semana do ATL, 2 das 33 de interlocução e 5 das 30 de deliberação; no controle, 2 das 33 de deliberação. As edições de 2010 e 2012 não foram em Brasília. Uma atividade do Congresso não é o mesmo que um encontro com o executivo: não some os dois. O banco tem 282 atividades, e só 102 entram aqui: ficam de fora as edições virtuais, as sessões sobre o próprio ATL e as atividades que tratam de povos indígenas sem o movimento nem uma norma da lista, entre outras.`,
 
 contexto_t: `Contexto institucional`,
 contexto_sub: `O que o executivo diz e propõe gastar com os povos indígenas, e as normas que o ATL combateu.`,
@@ -96,7 +96,7 @@ metod_ia: `<p>O modelo Claude, da Anthropic, classificou parte dos dados seguind
 <ul>
 <li><strong>Documentos e agendas:</strong> Claude Sonnet 5.5; quem é recebido, Sonnet 5.6; local do encontro, regra de texto.</li>
 <li><strong>Mensagens e orçamento:</strong> Claude Sonnet 5.5; no orçamento, regras fixas para pessoal e funcionamento.</li>
-<li><strong>Congresso:</strong> 151 das 280 atividades pelo pesquisador e 129 por inteligência artificial, com revisão dele nos casos de dúvida.</li>
+<li><strong>Congresso:</strong> 151 das 282 atividades pelo pesquisador e 131 por inteligência artificial, com revisão dele nos casos de dúvida.</li>
 <li><strong>Programação:</strong> regras de texto com correção manual; tendas regionais, só pelo pesquisador.</li>
 <li><strong>Posição sobre as normas:</strong> pesquisador e inteligência artificial em separado; ele decidiu as divergências.</li>
 </ul>
@@ -114,7 +114,7 @@ metod_limites: `<ul>
 <li><strong>Registros incompletos.</strong> Só aparece o que foi registrado, e as fontes melhoraram com o tempo.</li>
 <li><strong>Documentos desiguais.</strong> Variam em número, tamanho e finalidade; um de 2004 só existe em versão resumida.</li>
 <li><strong>Números declarados.</strong> Participantes e povos não têm contagem independente.</li>
-<li><strong>Dados preliminares.</strong> Falta decidir se 2013 e 2014 contam como edições, e as datas de 2026 são provisórias.</li>
+<li><strong>Dados preliminares.</strong> A pesquisa está em andamento, e os números podem mudar.</li>
 </ul>`,
 metod_citar_t: `Como citar`,
 metod_citar: `<p>FREITAS, Pedro Barbosa de; SOARES, Leonardo Barros (orientador). <strong>Acampamento Terra Livre e o Estado</strong>: banco de dados, 2004–2026 (dados preliminares). Viçosa, MG: Universidade Federal de Viçosa, 2026. Disponível em: https://pdvrx.github.io/ic-atl/. Acesso em: [data de acesso].</p><p>Os dados podem mudar: informe sempre a data de acesso. Para citar um documento do ATL, cite o próprio documento, e não este site.</p>`,
@@ -127,11 +127,10 @@ rodape_dados: `Fontes: documentos e programações do ATL; agendas públicas do 
 rodape_aviso: `Dados preliminares, de pesquisa em andamento. O site descreve registros públicos e não representa a posição da Apib, do movimento indígena ou de órgãos do governo.`,
 
 nota_fora_brasilia: `Esta edição não foi em Brasília: a de 2010 aconteceu em Campo Grande (MS) e a de 2012, no Rio de Janeiro. Considere isso ao ler os dados do Congresso.`,
-nota_mobilizacao: `Neste ano houve uma mobilização nacional indígena, e os documentos da época não a chamam de Acampamento Terra Livre; o histórico publicado depois pela Apib a inclui entre os ATLs. A pesquisa ainda não decidiu se ela conta como edição. O documento de 2014 é uma carta de setembro; as datas de 2014 são as da mobilização de maio, as mesmas usadas para o Congresso.`,
+nota_sem_numero: `Edição sem número. Neste ano houve uma mobilização nacional indígena, e os documentos da época não a chamam de Acampamento Terra Livre. O histórico publicado depois pela Apib a inclui entre os ATLs, e a pesquisa segue esse histórico; a Apib não informa o número da edição. O documento de 2014 é uma carta de setembro; as datas de 2014 são as da mobilização de maio, as mesmas usadas para o Congresso.`,
 nota_numeracao_2016: `A numeração varia nas fontes: a Apib chama esta edição de 13ª no título do manifesto, mas o texto do próprio manifesto diz 12ª.`,
 nota_numeracao_2018_2019: `A numeração se repete nas fontes: tanto a edição de 2018 quanto a de 2019 foram chamadas de 15ª.`,
 nota_virtual: `Edição pela internet, por causa da pandemia de covid-19. Fica fora das comparações de encontros, programação e Congresso.`,
-nota_datas_provisorias: `As datas desta edição são provisórias e ainda serão conferidas na programação oficial.`,
 nota_transicao_2016: `O governo mudou durante esta edição: Dilma Rousseff foi afastada em 12 de maio de 2016, e Michel Temer assumiu como interino. Os documentos do ano estão classificados no governo Temer.`,
 sem_fonte_executivo: `Sem fonte. As agendas reunidas pela pesquisa começam em 2019. Isso não quer dizer que não houve encontros neste ano.`,
 sem_fonte_programacao: `Sem fonte. A pesquisa reuniu as programações de 2022 a 2025. Isso não quer dizer que não houve atividades neste ano.`,
@@ -156,7 +155,7 @@ sobre_ler: `<ul><li><strong>Ordinary week, or control:</strong> a nearby period 
 
 geral_t: `Overview`,
 geral_sub: `The size of the databases and the editions of the ATL, one card per year. Click an edition to see its documents, program and records.`,
-geral_nota: `Editions are identified by year, because the official numbering varies between the documents themselves. Whether the national mobilizations of 2013 and 2014 count as ATL editions is still an open question. The leading theme is the main theme of the most passages in that year’s documents, leaving out “No theme” passages; in case of a tie, the card shows all tied themes.`,
+geral_nota: `Editions are identified by year, because the official numbering varies between the documents themselves. The 2013 and 2014 editions appear without a number, because Apib does not state their numbers. The leading theme is the main theme of the most passages in that year’s documents, leaving out “No theme” passages; in case of a tie, the card shows all tied themes.`,
 
 pede_t: `What the ATL asks for`,
 pede_sub: `The final documents, letters, declarations and manifestos of the ATL, from 2004 to 2026, divided into passages. Each passage is a paragraph or a list item and was given a theme, an addressee, a stage and a tone.`,
@@ -184,13 +183,13 @@ programacao_nota: `The source is the published program: it shows what was planne
 
 executivo_t: `Meetings with the federal executive`,
 executivo_sub: `Meetings between federal government officials and the Indigenous movement recorded in public calendars: at the camp and elsewhere, in the ATL week and in an ordinary week.`,
-executivo_nota: `Calendars are filled in by the officials themselves, and a meeting that was not recorded does not appear here. Sources exist only from 2019 and are more complete from 2022; Funai appears in them only from October 2022. For this reason, compare the ATL week with the ordinary week of the same period, not one administration with another. The ordinary week is four weeks earlier (five in 2024, to avoid a holiday) and has the same number of working days. A meeting with several officials counts once. Of the 487 meetings from 2023 to 2026, 5 belong to state-level agencies (Espírito Santo and Rondônia) that appear in the same source; they are still included in the count. Indigenous people in public office count as officials, not as the movement. Do not add these numbers to those for Congress.`,
+executivo_nota: `Calendars are filled in by the officials themselves, and a meeting that was not recorded does not appear here. Sources exist only from 2019 and are more complete from 2022; Funai appears in them only from October 2022. For this reason, compare the ATL week with the ordinary week of the same period, not one administration with another. The ordinary week is four weeks earlier (five in 2024, to avoid a holiday) and has the same number of working days. A meeting with several officials counts once. Only federal agencies are counted: 5 meetings of state-level agencies (Espírito Santo and Rondônia) that appear in the same source were left out. Indigenous people in public office count as officials, not as the movement. Do not add these numbers to those for Congress.`,
 executivo_quem_t: `Who is received`,
 executivo_quem_sub: `Whether the record mentions an Indigenous organization, a people, community or leader, or does not say who was present. Data from 2023 to 2026. The same meeting can mention both an organization and a people, so the categories do not add up to 100%. These are the same meetings as in the previous charts, with the four editions added together.`,
 
 congresso_t: `Activities in Congress`,
 congresso_sub: `Official activities of the Chamber of Deputies and the Senate in the ATL week and in a control period. Dialogue means an activity that lists Indigenous leaders or organizations among its participants; deliberation means one that deals with a legal measure on the project’s list, usually cited by the ATL, with no record of the movement.`,
-congresso_nota: `The control is a nearby period in the same month, before or after the ATL, and may have a different number of working days. Compare the direction, not the exact size. Senate sources became more complete in 2012 (committees) and 2015 (floor sessions). Some activities are listed as canceled or not held and are still counted: in the ATL week, 2 of the 33 dialogue and 5 of the 30 deliberation activities; in the control, 2 of the 33 deliberation activities. The 2010 and 2012 editions were not held in Brasília. An activity in Congress is not the same as a meeting with the executive: do not add the two. The database has 280 activities, and only 102 are counted here: the virtual editions, sessions about the ATL itself, and activities on Indigenous peoples with neither the movement nor a listed measure, among others, are left out.`,
+congresso_nota: `The control is a nearby period in the same month, before or after the ATL, and may have a different number of working days. Compare the direction, not the exact size. Senate sources became more complete in 2012 (committees) and 2015 (floor sessions). Some activities are listed as canceled or not held and are still counted: in the ATL week, 2 of the 33 dialogue and 5 of the 30 deliberation activities; in the control, 2 of the 33 deliberation activities. The 2010 and 2012 editions were not held in Brasília. An activity in Congress is not the same as a meeting with the executive: do not add the two. The database has 282 activities, and only 102 are counted here: the virtual editions, sessions about the ATL itself, and activities on Indigenous peoples with neither the movement nor a listed measure, among others, are left out.`,
 
 contexto_t: `Institutional context`,
 contexto_sub: `What the executive says and proposes to spend on Indigenous peoples, and the legal measures the ATL opposed.`,
@@ -232,7 +231,7 @@ metod_ia: `<p>The model Claude, made by Anthropic, classified part of the data f
 <ul>
 <li><strong>Documents and calendars:</strong> Claude Sonnet 5.5; who is received, Sonnet 5.6; place of the meeting, text rule.</li>
 <li><strong>Messages and budget:</strong> Claude Sonnet 5.5; in the budget, fixed rules for staff and running costs.</li>
-<li><strong>Congress:</strong> 151 of the 280 activities by the researcher and 129 by artificial intelligence, with the researcher reviewing the doubtful cases.</li>
+<li><strong>Congress:</strong> 151 of the 282 activities by the researcher and 131 by artificial intelligence, with the researcher reviewing the doubtful cases.</li>
 <li><strong>Program:</strong> text rules with manual correction; regional tents, by the researcher alone.</li>
 <li><strong>Position on legal measures:</strong> the researcher and artificial intelligence separately; the researcher settled the disagreements.</li>
 </ul>
@@ -250,7 +249,7 @@ metod_limites: `<ul>
 <li><strong>Incomplete records.</strong> Only what was recorded appears, and the sources improved over time.</li>
 <li><strong>Uneven documents.</strong> They vary in number, length and purpose; one from 2004 exists only in a summarized version.</li>
 <li><strong>Declared numbers.</strong> Participants and peoples have no independent count.</li>
-<li><strong>Preliminary data.</strong> It is still undecided whether 2013 and 2014 count as editions, and the 2026 dates are provisional.</li>
+<li><strong>Preliminary data.</strong> The research is ongoing, and the numbers may change.</li>
 </ul>`,
 metod_citar_t: `How to cite`,
 metod_citar: `<p>FREITAS, Pedro Barbosa de; SOARES, Leonardo Barros (orientador). <strong>Acampamento Terra Livre e o Estado</strong>: banco de dados, 2004–2026 (dados preliminares). Viçosa, MG: Universidade Federal de Viçosa, 2026. Disponível em: https://pdvrx.github.io/ic-atl/. Acesso em: [data de acesso].</p><p>The reference follows the Brazilian standard (ABNT); replace the brackets with your access date. The data may change, so always give the access date. To cite an ATL document, cite the document itself, not this site.</p>`,
@@ -263,11 +262,10 @@ rodape_dados: `Sources: ATL documents and programs; public calendars of the fede
 rodape_aviso: `Preliminary data from ongoing research. The site describes public records and does not represent the position of Apib, the Indigenous movement or government agencies.`,
 
 nota_fora_brasilia: `This edition was not held in Brasília: the 2010 edition took place in Campo Grande (state of Mato Grosso do Sul) and the 2012 edition in Rio de Janeiro. Keep this in mind when reading the data on Congress.`,
-nota_mobilizacao: `This year there was a national Indigenous mobilization, and the documents from that time do not call it the Free Land Camp; the history Apib published later lists it among the camps. The project has not yet decided whether it counts as an edition. The 2014 document is a letter from September; the 2014 dates are those of the May mobilization, the same ones used for Congress.`,
+nota_sem_numero: `Edition without a number. This year there was a national Indigenous mobilization, and the documents from that time do not call it the Free Land Camp. The history Apib published later lists it among the camps, and the project follows that history; Apib does not state the edition number. The 2014 document is a letter from September; the 2014 dates are those of the May mobilization, the same ones used for Congress.`,
 nota_numeracao_2016: `The numbering varies across sources: Apib calls this the 13th edition in the title of the manifesto, but the text of the manifesto itself says 12th.`,
 nota_numeracao_2018_2019: `The numbering repeats in the sources: both the 2018 and the 2019 editions were called the 15th.`,
 nota_virtual: `Held online because of the Covid-19 pandemic. It is left out of the comparisons of meetings, program and Congress.`,
-nota_datas_provisorias: `The dates of this edition are provisional and have yet to be checked against the official program.`,
 nota_transicao_2016: `The administration changed during this edition: Dilma Rousseff was suspended from office on May 12, 2016, and Michel Temer took over as interim president. That year’s documents are classified under the Temer administration.`,
 sem_fonte_executivo: `No source. The calendars gathered by the project start in 2019. This does not mean there were no meetings this year.`,
 sem_fonte_programacao: `No source. The project gathered the programs from 2022 to 2025. This does not mean there were no activities this year.`,

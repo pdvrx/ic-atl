@@ -11,13 +11,13 @@
 
   var UI = {
     pt: {
-      titulo: 'Acampamento Terra Livre {ano}', titulo_mob: 'Mobilização nacional de {ano}', sel_ano: 'Edição',
+      titulo: 'Acampamento Terra Livre {ano}', sel_ano: 'Edição',
       anterior: 'Edição anterior', proxima: 'Próxima edição', nav: 'Navegação entre edições',
       ficha: 'Ficha da edição', edicao: 'Edição', tema_ed: 'Tema da edição', datas: 'Datas', local: 'Local', governo: 'Governo',
       modalidade: 'Modalidade', presencial: 'presencial', virtual: 'virtual',
       participantes: 'Participantes declarados', povos: 'Povos declarados', notas: 'Notas',
       declarado: 'Participantes e povos são os números divulgados pela organização ou pela imprensa, sem verificação da pesquisa.',
-      sem_numero: 'numeração não confirmada', sem_info: 'sem informação', sem_fonte: 'sem fonte',
+      sem_numero: 'sem número', sem_info: 'sem informação', sem_fonte: 'sem fonte',
       abas: 'Dados da edição', documentos: 'Documentos', programacao: 'Programação', executivo: 'Executivo', congresso: 'Congresso',
       docs_t: 'Documentos do ATL nesta edição', sem_link: 'sem link público', abre: 'abre em nova aba',
       perfil_t: 'Perfil dos trechos', perfil_sub: 'Trechos dos documentos desta edição, contados uma vez em cada quadro. A barra mostra a parte do total; o número é a contagem de trechos.',
@@ -54,13 +54,13 @@
       m_sobre: 'Sobre', m_geral: 'Visão geral', m_pede: 'O que o ATL pede', m_contexto: 'Contexto', m_trechos: 'Trechos', m_metod: 'Metodologia', m_equipe: 'Equipe'
     },
     en: {
-      titulo: 'Free Land Camp (ATL) {ano}', titulo_mob: 'National mobilization of {ano}', sel_ano: 'Edition',
+      titulo: 'Free Land Camp (ATL) {ano}', sel_ano: 'Edition',
       anterior: 'Previous edition', proxima: 'Next edition', nav: 'Navigation between editions',
       ficha: 'Edition summary', edicao: 'Edition', tema_ed: 'Theme of the edition', datas: 'Dates', local: 'Place', governo: 'Government',
       modalidade: 'Format', presencial: 'in person', virtual: 'online',
       participantes: 'Reported participants', povos: 'Reported peoples', notas: 'Notes',
       declarado: 'Participants and peoples are the figures released by the organizers or the press, not verified by this research.',
-      sem_numero: 'numbering not confirmed', sem_info: 'no information', sem_fonte: 'no source',
+      sem_numero: 'no number', sem_info: 'no information', sem_fonte: 'no source',
       abas: 'Edition data', documentos: 'Documents', programacao: 'Program', executivo: 'Executive', congresso: 'Congress',
       docs_t: 'ATL documents in this edition', sem_link: 'no public link', abre: 'opens in a new tab',
       perfil_t: 'Profile of the passages', perfil_sub: 'Passages from this edition’s documents, counted once in each panel. The bar shows the share of the total; the number is the count of passages.',
@@ -158,8 +158,7 @@
   }
   function edicao(ano) { return D.edicoes.filter(function (e) { return String(e.ano) === String(ano); })[0]; }
   function doAno(lista) { return (R[lista] || []).filter(function (r) { return String(r.ano) === String(est.ano); }); }
-  function mobilizacao(e) { return (e.notas || []).indexOf('mobilizacao') >= 0; }
-  function nomeEdicao(e) { return u(mobilizacao(e) ? 'titulo_mob' : 'titulo', { ano: e.ano }); }
+  function nomeEdicao(e) { return u('titulo', { ano: e.ano }); }
 
   /* ---------- estado na URL ---------- */
   function endereco(muda) {

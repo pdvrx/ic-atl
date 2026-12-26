@@ -44,7 +44,7 @@
       placar: 'Situação atual das normas combatidas', placar_sub: '{0} normas', normas_lista: 'Lista das normas combatidas', kappa_ver: 'Ver a concordância em cada variável', ementa: 'Ementa oficial', normas_lista_sub: 'Escolha uma situação para filtrar.', desfecho: 'Situação', citada: 'Edições que a citam', abrir_norma: 'Abrir a norma', nova_aba: 'abre em nova aba',
       buscar: 'Buscar no texto', buscar_ex: 'Ex.: demarcação', limpar: 'Limpar filtros', achados: '{0} de {1} trechos', nada: 'Nenhum trecho com esses filtros. Tente outra palavra ou limpe os filtros.', anterior: 'Anterior', proxima: 'Próxima', pagina: 'Página {0} de {1}', ver_edicao: 'Ver a edição', ver_doc: 'Documento original', t_princ: 'tema principal',
       kappa_leg: 'Concordância entre a classificação e o pesquisador', banco: 'Banco', variavel: 'Variável', casos: 'Casos', kappa: 'Kappa', ic: 'Intervalo de 95%', a: 'a',
-      sem_antes: 'Sem fonte nas edições de {0} a {1}.', sem_grafico: 'O gráfico não carregou. Os mesmos dados estão na tabela.', carregando: 'Carregando o gráfico.', mobilizacao: 'mobilização',
+      sem_antes: 'Sem fonte nas edições de {0} a {1}.', sem_grafico: 'O gráfico não carregou. Os mesmos dados estão na tabela.', carregando: 'Carregando o gráfico.', sem_numero: 'sem número',
       eq_orient: 'Orientador', eq_orient_af: 'Departamento de Ciências Sociais, Universidade Federal de Viçosa', eq_bols: 'Pesquisador bolsista (PIBIC)', eq_bols_af: 'Graduação, Universidade Federal de Viçosa', lattes: 'Currículo Lattes',
       
     },
@@ -80,7 +80,7 @@
       placar: 'Current status of the opposed measures', placar_sub: '{0} measures', normas_lista: 'List of opposed measures', kappa_ver: 'See the agreement for each variable', ementa: 'Official summary (in Portuguese)', normas_lista_sub: 'Choose a status to filter.', desfecho: 'Status', citada: 'Editions citing it', abrir_norma: 'Open the measure', nova_aba: 'opens in a new tab',
       buscar: 'Search the text (in Portuguese)', buscar_ex: 'E.g. demarcação', limpar: 'Clear filters', achados: '{0} of {1} passages', nada: 'No passages match these filters. Try another word or clear the filters.', anterior: 'Previous', proxima: 'Next', pagina: 'Page {0} of {1}', ver_edicao: 'View the edition', ver_doc: 'Original document', t_princ: 'main theme',
       kappa_leg: 'Agreement between the classification and the researcher', banco: 'Database', variavel: 'Variable', casos: 'Cases', kappa: 'Kappa', ic: '95% interval', a: 'to',
-      sem_antes: 'No source for the {0} to {1} editions.', sem_grafico: 'The chart did not load. The same data are in the table.', carregando: 'Loading the chart.', mobilizacao: 'mobilization',
+      sem_antes: 'No source for the {0} to {1} editions.', sem_grafico: 'The chart did not load. The same data are in the table.', carregando: 'Loading the chart.', sem_numero: 'no number',
       eq_orient: 'Advisor', eq_orient_af: 'Department of Social Sciences, Federal University of Viçosa (UFV)', eq_bols: 'Research fellow (PIBIC)', eq_bols_af: 'Undergraduate, Federal University of Viçosa (UFV)', lattes: 'Lattes CV',
       
     }
@@ -353,7 +353,7 @@
         u('c_exec') + ': ' + (virtual(e) ? u('virtual') : ex === null ? u('sem_fonte') : num(e.executivo.acampamento) + ' ' + u('no_acamp') + ', ' + num(e.executivo.fora_atl) + ' ' + u('fora'))];
       if (e.participantes) d.push(esc(typeof e.participantes === 'number' ? num(e.participantes) : txt(e.participantes)) + ' ' + u('participantes'));
       var notas = e.notas || [];
-      var lado = notas.indexOf('mobilizacao') >= 0 ? u('mobilizacao') : (e.numero ? u('edicao_n', num(e.numero)) : '');
+      var lado = e.numero ? u('edicao_n', num(e.numero)) : u('sem_numero');
       var loc = virtual(e) ? u('virtual') : txt(e.local, 'local');
       return '<li><a class="ficha" href="' + linkEd(e.ano) + '" data-dica="' + esc(d.join('<br>')) + '" style="background-color:' + corpo + '">' +
         '<span class="f-ano ' + cls + '" style="' + cab + '">' + esc(e.ano) + '<span class="f-num"' + (cor && cor.length > 1 ? ' style="color:' + sobre(cor[cor.length - 1]) + '"' : '') + '>' + esc(lado) + '</span></span>' +

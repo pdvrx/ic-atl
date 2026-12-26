@@ -17,12 +17,12 @@ Site com os dados da pesquisa sobre o Acampamento Terra Livre (ATL) e a sua rela
 
 | Item | Total | Descrição |
 |---|---|---|
-| Edições | 23 | Anos de 2004 a 2026. Falta decidir se 2013 e 2014 contam como edições. |
+| Edições | 23 | Anos de 2004 a 2026. As de 2013 e 2014 não têm número, porque a Apib não o informa. |
 | Documentos do ATL | 32 | Documentos finais, cartas, declarações e manifestos. |
 | Trechos classificados | 779 | Cada trecho é um parágrafo ou um item de lista. |
 | Atividades de programação | 235 | Edições de 2022 a 2025. |
-| Encontros com o executivo | 506 | Na semana do ATL e na semana comum, em 2019 e de 2022 a 2026. |
-| Atividades do Congresso | 280 | 102 entram nos gráficos: interlocução com o movimento e deliberação de normas. |
+| Encontros com o executivo | 503 | Só órgãos federais, na semana do ATL e na semana comum, em 2019 e de 2022 a 2026. |
+| Atividades do Congresso | 282 | 102 entram nos gráficos: interlocução com o movimento e deliberação de normas. |
 | Parágrafos das Mensagens | 1.281 | Sobre povos indígenas, nas Mensagens presidenciais de 2005 a 2026. |
 | Normas | 64 | 38 delas combatidas pelo ATL. |
 
