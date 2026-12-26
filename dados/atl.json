@@ -3430,8 +3430,8 @@
  "normas": {
   "placar": {
    "favoravel_sem_decisao": 8,
-   "favoravel_por_ato": 5,
-   "contrario": 11,
+   "favoravel_por_ato": 6,
+   "contrario": 10,
    "pendente": 9,
    "sem_desfecho": 3,
    "a_parte": 2
@@ -3587,6 +3587,18 @@
     "url": null
    },
    {
+    "id": "EC95_2016",
+    "nome": "EC 95/2016",
+    "ementa": "Altera o Ato das Disposições Constitucionais Transitórias, para instituir o Novo Regime Fiscal, e dá outras providências.",
+    "resumo": "Limitou o crescimento dos gastos federais, o chamado teto de gastos. Valeria por vinte anos, mas foi revogada em 2023, com a nova regra fiscal.",
+    "resumo_en": "Capped the growth of federal spending, the so-called spending ceiling. It was meant to last twenty years but was repealed in 2023, with the new fiscal rule.",
+    "grupo": "favoravel_por_ato",
+    "anos": [
+     2018
+    ],
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc95.htm"
+   },
+   {
     "id": "PARECERAGU1_2017",
     "nome": "Parecer AGU 1/2017",
     "ementa": null,
@@ -3688,7 +3700,10 @@
    },
    {
     "id": "PL3729_2004",
-    "nome": "PL 3729/2004 (atual PL 2159/2021)",
+    "nome": {
+     "pt": "PL 3729/2004 (atual PL 2159/2021)",
+     "en": "PL 3729/2004 (now PL 2159/2021)"
+    },
     "ementa": "Dispõe sobre o licenciamento ambiental; regulamenta o inciso IV do § 1º do art. 225 da Constituição Federal; altera as Leis nºs 9.605, de 12 de fevereiro de 1998, e 9.985, de 18 de julho de 2000; revoga dispositivo da Lei nº 7.661, de 16 de maio de 1988; e dá outras providências.",
     "resumo": "Cria uma lei geral do licenciamento ambiental, a autorização exigida para obras e atividades que afetam o meio ambiente.",
     "resumo_en": "Creates a general law on environmental licensing, the permit required for projects and activities that affect the environment.",
@@ -3698,18 +3713,6 @@
      2022
     ],
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=257161"
-   },
-   {
-    "id": "EC95_2016",
-    "nome": "EC 95/2016",
-    "ementa": "Altera o Ato das Disposições Constitucionais Transitórias, para instituir o Novo Regime Fiscal, e dá outras providências.",
-    "resumo": "Limitou por vinte anos o crescimento dos gastos federais, o chamado teto de gastos.",
-    "resumo_en": "Capped the growth of federal spending for twenty years, the so-called spending ceiling.",
-    "grupo": "contrario",
-    "anos": [
-     2018
-    ],
-    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc95.htm"
    },
    {
     "id": "PL490_2007",
