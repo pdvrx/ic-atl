@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acampamento Terra Livre: dados da pesquisa</title>
+<meta name="description" content="Dados descritivos sobre o Acampamento Terra Livre: documentos, programação, encontros com o Executivo e atividade no Congresso, por edição.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,900&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css">
+<style>
+/* só da página principal */
+@media(min-width:1000px){#cartoes{grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;}#cartoes .card{padding:16px 14px;}#cartoes .clbl{min-height:2.8em;}}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(138px,1fr));gap:10px;list-style:none;}
+.ficha{display:flex;flex-direction:column;height:100%;min-height:128px;border:1px solid var(--areia);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--noite);background:#fff;transition:transform .15s,box-shadow .15s;}
+.ficha:hover,.ficha:focus-visible{color:var(--noite);transform:translateY(-2px);box-shadow:0 6px 16px rgba(14,24,40,.16);}
+.f-ano{display:flex;justify-content:space-between;align-items:baseline;gap:6px;padding:7px 11px;font-size:20px;font-weight:600;line-height:1.3;}
+.f-num{font-size:12px;font-weight:500;}
+.f-corpo{flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:6px;padding:9px 11px;}
+.f-val{font-size:13.5px;font-weight:500;line-height:1.35;}
+.f-loc{font-size:12px;line-height:1.35;color:#3F4C5D;}
+.f-ano.semfonte,.f-ano.virtual{color:var(--noite);}
+.graf{position:relative;height:300px;}
+.graf.alto{height:360px;}
+.graf canvas{display:block;}
+.rolagem .graf{min-width:var(--min,0);}
+.sem-chart{font-size:14px;color:var(--cinza);}
+.calor th,.calor td{padding:7px 3px;vertical-align:middle;}
+.calor thead th{text-align:center;font-size:12px;}
+.calor thead th:first-child{text-align:left;}
+.calor thead small{display:block;font-weight:400;font-size:12px;}
+.calor tbody th{position:sticky;left:0;background:#fff;z-index:1;min-width:150px;font-size:13.5px;}
+.calor thead th:first-child{position:sticky;left:0;background:#fff;z-index:1;}
+.calor td{text-align:center;min-width:30px;border:1px solid #fff;font-size:13px;}
+.calor td.zero{color:#5F6C7C;}
+.calor tbody tr:hover td{background-color:revert-layer;}
+.controles{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:14px;}
+.controles .campo{flex:1 1 220px;max-width:420px;}
+.filtros{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;}
+.filtros .busca{grid-column:1/-1;}
+.barra-res{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin:18px 0 6px;font-size:14px;color:var(--cinza);}
+.trechos,.normas{list-style:none;}
+.trecho{padding:18px 0;border-top:1px solid var(--linha);}
+.t-cab{font-size:13.5px;color:var(--cinza);margin-bottom:6px;}
+.t-txt{font-size:15.5px;line-height:1.65;max-width:78ch;white-space:pre-line;}
+.t-txt mark{background:#FAD98A;color:inherit;padding:0 1px;}
+.t-etq{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;}
+.etq.princ{background:var(--terra);border-color:var(--terra);color:#fff;}
+.pag{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:18px;font-size:14px;flex-wrap:wrap;}
+.normas li{padding:14px 0;border-top:1px solid var(--linha);display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:6px 24px;}
+.rolagem{max-height:520px;overflow-y:auto;border:1px solid var(--linha);border-radius:8px;padding:0 18px;}
+.normas li:first-child{border-top:none;}
+.n-nome{font-weight:600;font-size:15px;}
+.n-em{font-size:14px;color:#3F4C5D;}
+.n-lado{font-size:13.5px;color:var(--cinza);}
+.equipe{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;}
+.pessoa{border:1px solid var(--areia);border-radius:10px;padding:20px;background:#fff;}
+.pnome{font-weight:600;font-size:16px;line-height:1.35;}
+.pcargo,.pafil{font-size:14px;color:var(--cinza);}
+.pessoa a{display:inline-block;margin-top:8px;font-size:14px;font-weight:500;}
+@media(max-width:900px){.filtros{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:620px){
+  .grade{grid-template-columns:1fr 1fr;}
+  .normas li{grid-template-columns:minmax(0,1fr);}
+  .calor tbody th{min-width:118px;max-width:130px;font-size:13px;}
+}
+</style>
+</head>
+<body>
+<a class="pular" href="#sobre">Ir para o conteúdo</a>
+
+<header>
+<div class="hi">
+  <p class="hlbl" id="hero-aviso"></p>
+  <h1 data-i18n="hero_titulo">Acampamento Terra Livre</h1>
+  <p class="hsub" data-i18n="hero_sub"></p>
+  <div class="hmeta" id="hero-meta"></div>
+</div>
+</header>
+
+<nav id="menu" data-ui-rotulo="nav">
+  <button type="button" id="navToggle" class="nav-toggle" aria-expanded="false"><span></span></button>
+  <div class="ni" id="nav-itens">
+    <a href="#sobre" data-ui="m_sobre">Sobre</a>
+    <a href="#geral" data-ui="m_geral">Visão geral</a>
+    <div class="navdrop">
+      <a href="#pede" class="navdrop-trig" data-ui="m_pede">O que o ATL pede</a>
+      <div class="navdrop-menu">
+        <a href="#temas" data-ui="m_temas">Temas</a>
+        <a href="#destinatarios" data-ui="m_dest">Destinatários</a>
+        <a href="#etapas" data-ui="m_etapas">Etapas</a>
+        <a href="#tom" data-ui="m_tom">Tom</a>
+      </div>
+    </div>
+    <a href="#programacao" data-ui="m_prog">Programação</a>
+    <a href="#executivo" data-ui="m_exec">Executivo</a>
+    <a href="#congresso" data-ui="m_cong">Congresso</a>
+    <div class="navdrop">
+      <a href="#contexto" class="navdrop-trig" data-ui="m_ctx">Contexto</a>
+      <div class="navdrop-menu">
+        <a href="#mensagens" data-ui="m_mensagens">Agenda</a>
+        <a href="#orcamento" data-ui="m_orcamento">Orçamento</a>
+        <a href="#normas" data-ui="m_normas">Normas</a>
+      </div>
+    </div>
+    <a href="#trechos" data-ui="m_trechos">Trechos</a>
+    <a href="#metod" data-ui="m_metod">Metodologia</a>
+    <a href="#equipe" data-ui="m_equipe">Equipe</a>
+    <button type="button" id="langbtn" class="langbtn">
+      <svg class="langbtn-globe" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
+      <span id="langbtn-code" aria-hidden="true">EN</span>
+    </button>
+  </div>
+</nav>
+
+<main>
+<noscript><p class="nota">Este site precisa de JavaScript para mostrar os dados. This site needs JavaScript to show the data.</p></noscript>
+<div id="erro-dados"></div>
+
+<section class="sec" id="sobre">
+  <h2 class="stit" data-i18n="sobre_t">Sobre o site e os dados</h2>
+  <p class="ssub" data-i18n="sobre_sub"></p>
+  <hr class="div">
+  <div class="g2">
+    <div class="blk"><h3 class="btit" data-i18n="sobre_atl_t"></h3><div class="prosa" data-i18n="sobre_atl"></div></div>
+    <div class="blk"><h3 class="btit" data-i18n="sobre_mostra_t"></h3><div class="prosa" data-i18n="sobre_mostra"></div></div>
+  </div>
+  <div class="blk"><h3 class="btit" data-i18n="sobre_ler_t"></h3><div class="prosa" data-i18n="sobre_ler"></div></div>
+</section>
+
+<section class="sec" id="geral">
+  <h2 class="stit" data-i18n="geral_t"></h2>
+  <p class="ssub" data-i18n="geral_sub"></p>
+  <hr class="div">
+  <div class="cards" id="cartoes"></div>
+  <div class="blk">
+    <h3 class="btit" data-ui="grade_t"></h3>
+    <p class="bsub" data-ui="grade_sub"></p>
+    <div class="pills" id="grade-sel" role="group" data-ui-rotulo="grade_sel"></div>
+    <div class="mleg" id="grade-leg"></div>
+    <ul class="grade" id="grade"></ul>
+    <div id="grade-tab"></div>
+    <div class="nota" data-i18n="geral_nota"></div>
+  </div>
+</section>
+
+<section class="sec" id="pede">
+  <h2 class="stit" data-i18n="pede_t"></h2>
+  <p class="ssub" data-i18n="pede_sub"></p>
+  <hr class="div">
+  <div class="nota" data-i18n="pede_nota" style="margin-top:0"></div>
+
+  <div class="sub" id="temas">
+    <h3 class="sub3" data-i18n="temas_t"></h3>
+    <p class="ssub" data-i18n="temas_sub"></p>
+    <div class="g2">
+      <div class="blk"><h4 class="btit" data-ui="temas_total"></h4><p class="bsub" id="temas-total-sub"></p><div id="temas-barras"></div></div>
+      <div class="blk">
+        <h4 class="btit" data-ui="temas_ed"></h4><p class="bsub" data-ui="temas_ed_sub"></p>
+        <div class="controles"><label class="campo"><span data-ui="tema"></span><select class="selec" id="tema-sel"></select></label></div>
+        <div id="g-tema"></div>
+      </div>
+    </div>
+    <div class="blk"><h4 class="btit" data-ui="temas_mat"></h4><p class="bsub" data-ui="temas_mat_sub"></p><div id="temas-mat"></div>
+      <div class="nota" data-i18n="temas_nota"></div></div>
+  </div>
+
+  <div class="sub" id="destinatarios">
+    <h3 class="sub3" data-i18n="destinatarios_t"></h3>
+    <p class="ssub" data-i18n="destinatarios_sub"></p>
+    <div class="blk">
+      <h4 class="btit" data-ui="dest_tot"></h4>
+      <p class="bsub" id="dest-sub"></p>
+      <div class="pills" id="dest-sel" role="group" data-ui-rotulo="governo"></div>
+      <div id="dest-barras"></div>
+    </div>
+    <div class="blk"><h4 class="btit" data-ui="dest_mat"></h4><p class="bsub" data-ui="dest_mat_sub"></p><div id="dest-mat"></div>
+      <div class="nota" data-i18n="destinatarios_nota"></div></div>
+  </div>
+
+  <div class="sub" id="etapas">
+    <h3 class="sub3" data-i18n="etapas_t"></h3>
+    <p class="ssub" data-i18n="etapas_sub"></p>
+    <div class="blk"><h4 class="btit" data-ui="etapas_tot"></h4><p class="bsub" id="etapas-sub"></p><div id="etapas-barras"></div></div>
+    <div class="blk"><h4 class="btit" data-ui="etapas_mat"></h4><p class="bsub" data-ui="etapas_mat_sub"></p><div id="etapas-mat"></div>
+      <div class="nota" data-i18n="etapas_nota"></div></div>
+  </div>
+
+  <div class="sub" id="tom">
+    <h3 class="sub3" data-i18n="tom_t"></h3>
+    <p class="ssub" data-i18n="tom_sub"></p>
+    <div class="blk"><h4 class="btit" data-ui="tom_gov"></h4><p class="bsub" data-ui="tom_gov_sub"></p><div id="g-tom"></div>
+      <div class="nota" data-i18n="tom_nota"></div></div>
+  </div>
+</section>
+
+<section class="sec" id="programacao">
+  <h2 class="stit" data-i18n="programacao_t"></h2>
+  <p class="ssub" data-i18n="programacao_sub"></p>
+  <hr class="div">
+  <div class="pills" id="prog-sel" role="group" data-ui-rotulo="edicao"></div>
+  <div class="g2">
+    <div class="blk"><h3 class="btit" data-ui="prog_tipo"></h3><p class="bsub prog-sub"></p><div id="prog-tipo"></div></div>
+    <div class="blk"><h3 class="btit" data-ui="prog_fin"></h3><p class="bsub prog-sub"></p><div id="prog-fin"></div></div>
+  </div>
+  <div class="blk"><h3 class="btit" data-ui="prog_mat"></h3><p class="bsub" data-ui="prog_mat_sub"></p><div id="prog-mat"></div>
+    <div class="nota" data-i18n="programacao_nota"></div></div>
+</section>
+
+<section class="sec" id="executivo">
+  <h2 class="stit" data-i18n="executivo_t"></h2>
+  <p class="ssub" data-i18n="executivo_sub"></p>
+  <hr class="div">
+  <div class="cards" id="exec-cartoes"></div>
+  <div class="g2">
+    <div class="blk"><h3 class="btit" data-ui="ex_acamp"></h3><p class="bsub" data-ui="ex_acamp_sub"></p><div id="g-acamp"></div></div>
+    <div class="blk"><h3 class="btit" data-ui="ex_fora"></h3><p class="bsub" data-ui="ex_fora_sub"></p><div id="g-fora"></div></div>
+  </div>
+  <div class="nota" data-i18n="executivo_nota" style="margin:0 0 28px"></div>
+  <div class="blk"><h3 class="btit" data-i18n="executivo_quem_t"></h3><p class="bsub" data-i18n="executivo_quem_sub"></p><div id="g-quem"></div><p class="bsub" style="margin:12px 0 0" data-ui="ex_quem_obs"></p></div>
+</section>
+
+<section class="sec" id="congresso">
+  <h2 class="stit" data-i18n="congresso_t"></h2>
+  <p class="ssub" data-i18n="congresso_sub"></p>
+  <hr class="div">
+  <div class="g2">
+    <div class="blk"><h3 class="btit" data-ui="cg_int"></h3><p class="bsub cg-sub"></p><div id="cg-int-tot"></div></div>
+    <div class="blk"><h3 class="btit" data-ui="cg_del"></h3><p class="bsub cg-sub"></p><div id="cg-del-tot"></div></div>
+  </div>
+  <div class="blk"><h3 class="btit" data-ui="cg_int_ed"></h3><p class="bsub" data-ui="cg_ed_sub"></p><div id="g-cg-int"></div></div>
+  <div class="blk"><h3 class="btit" data-ui="cg_del_ed"></h3><p class="bsub" data-ui="cg_ed_sub"></p><div id="g-cg-del"></div>
+    <div class="nota" data-i18n="congresso_nota"></div></div>
+</section>
+
+<section class="sec" id="contexto">
+  <h2 class="stit" data-i18n="contexto_t"></h2>
+  <p class="ssub" data-i18n="contexto_sub"></p>
+  <hr class="div">
+  <div class="nota" data-i18n="contexto_nota" style="margin-top:0"></div>
+
+  <div class="sub" id="mensagens">
+    <h3 class="sub3" data-i18n="mensagens_t"></h3>
+    <p class="ssub" data-i18n="mensagens_sub"></p>
+    <div class="blk"><h4 class="btit" data-ui="msg_g"></h4><p class="bsub" data-ui="msg_g_sub"></p><div id="g-msg"></div>
+      <div class="nota" data-i18n="mensagens_nota"></div></div>
+  </div>
+
+  <div class="sub" id="orcamento">
+    <h3 class="sub3" data-i18n="orcamento_t"></h3>
+    <p class="ssub" data-i18n="orcamento_sub"></p>
+    <div class="blk"><h4 class="btit" data-ui="orc_g"></h4><p class="bsub" data-ui="orc_sub"></p><div id="g-orc"></div></div>
+    <div class="blk"><h4 class="btit" data-ui="orc_terra"></h4><p class="bsub" data-ui="orc_terra_sub"></p><div id="g-orc-terra"></div>
+      <div class="nota" data-i18n="orcamento_nota"></div></div>
+    <div class="blk"><h4 class="btit" data-ui="comp"></h4><p class="bsub" id="comp-sub"></p><div id="comp"></div>
+      <div class="nota" data-i18n="comparacao_nota"></div></div>
+  </div>
+
+  <div class="sub" id="normas">
+    <h3 class="sub3" data-i18n="normas_t"></h3>
+    <p class="ssub" data-i18n="normas_sub"></p>
+    <div class="blk"><h4 class="btit" data-ui="placar"></h4><p class="bsub" id="placar-sub"></p><div id="placar"></div>
+      <div class="nota" data-i18n="normas_nota"></div></div>
+    <div class="blk"><h4 class="btit" data-ui="normas_lista"></h4><p class="bsub" data-ui="normas_lista_sub"></p>
+      <div class="pills" id="normas-sel" role="group" data-ui-rotulo="desfecho"></div>
+      <div class="rolagem" id="normas-rol" tabindex="0" role="region" data-ui-rotulo="normas_lista"><ul class="normas" id="normas-ul"></ul></div></div>
+  </div>
+</section>
+
+<section class="sec" id="trechos">
+  <h2 class="stit" data-i18n="trechos_t"></h2>
+  <p class="ssub" data-i18n="trechos_sub"></p>
+  <hr class="div">
+  <div class="blk">
+    <form class="filtros" id="filtros" role="search">
+      <label class="campo busca"><span data-ui="buscar"></span><input class="entrada" type="search" id="f-q" autocomplete="off"></label>
+      <label class="campo"><span data-ui="edicao"></span><select class="selec" id="f-ano"></select></label>
+      <label class="campo"><span data-ui="tema"></span><select class="selec" id="f-tema"></select></label>
+      <label class="campo"><span data-ui="destinatario"></span><select class="selec" id="f-destinatario"></select></label>
+      <label class="campo"><span data-ui="etapa"></span><select class="selec" id="f-etapa"></select></label>
+      <label class="campo"><span data-ui="tom"></span><select class="selec" id="f-tom"></select></label>
+    </form>
+    <div class="barra-res"><span id="t-conta" role="status"></span><button type="button" class="botao" id="t-limpar" data-ui="limpar"></button></div>
+    <ul class="trechos" id="t-lista"></ul>
+    <div class="pag" id="t-pag"></div>
+    <div class="nota" data-i18n="trechos_nota"></div>
+  </div>
+</section>
+
+<section class="sec" id="metod">
+  <h2 class="stit" data-i18n="metod_t"></h2>
+  <p class="ssub" data-i18n="metod_sub"></p>
+  <hr class="div">
+  <div class="blk"><h3 class="btit" data-i18n="metod_fontes_t"></h3><div class="prosa" data-i18n="metod_fontes"></div></div>
+  <div class="blk"><h3 class="btit" data-i18n="metod_ia_t"></h3><div class="prosa" data-i18n="metod_ia"></div>
+    <details class="mais"><summary data-ui="kappa_ver"></summary><div id="kappa"></div></details></div>
+  <div class="g2">
+    <div class="blk"><h3 class="btit" data-i18n="metod_controle_t"></h3><div class="prosa" data-i18n="metod_controle"></div></div>
+    <div class="blk"><h3 class="btit" data-i18n="metod_limites_t"></h3><div class="prosa" data-i18n="metod_limites"></div></div>
+  </div>
+  <div class="blk"><h3 class="btit" data-i18n="metod_citar_t"></h3><div class="prosa" data-i18n="metod_citar"></div></div>
+  <div class="nota" data-i18n="metod_nota"></div>
+</section>
+
+<section class="sec" id="equipe">
+  <h2 class="stit" data-i18n="equipe_t"></h2>
+  <p class="ssub" data-i18n="equipe_sub"></p>
+  <hr class="div">
+  <div class="equipe">
+    <div class="pessoa"><p class="pnome">Prof. Dr. Leonardo Barros Soares</p><p class="pcargo" data-ui="eq_orient"></p><p class="pafil" data-ui="eq_orient_af"></p>
+      <a href="https://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K4210013U6" target="_blank" rel="noopener" data-ui="lattes" aria-label="Lattes: Leonardo Barros Soares"></a></div>
+    <div class="pessoa"><p class="pnome">Pedro Barbosa de Freitas</p><p class="pcargo" data-ui="eq_bols"></p><p class="pafil" data-ui="eq_bols_af"></p>
+      <a href="https://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K1111560Z6" target="_blank" rel="noopener" data-ui="lattes" aria-label="Lattes: Pedro Barbosa de Freitas"></a></div>
+  </div>
+  <div class="nota" data-i18n="equipe_nota"></div>
+</section>
+</main>
+
+<footer>
+  <div data-i18n="rodape_aviso"></div>
+  <div data-i18n="rodape_dados"></div>
+</footer>
+
+<!-- O Chart.js entra por fora da ordem: se não carregar, a página abre as tabelas no lugar dos gráficos. -->
+<script>window.chartEstado='espera';function chartPronto(ok){window.chartEstado=ok?'ok':'falha';if(window.aoChart)window.aoChart();}</script>
+<script async src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js" onload="chartPronto(true)" onerror="chartPronto(false)"></script>
+<script src="dados/atl.js"></script>
+<script src="dados/registros.js"></script>
+<script src="js/textos.js"></script>
+<script src="js/comum.js"></script>
+<script src="js/principal.js"></script>
+</body>
+</html>

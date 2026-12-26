@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acampamento Terra Livre: ficha da edição</title>
+<meta name="description" content="Ficha de uma edição do Acampamento Terra Livre: documentos, programação, encontros com o Executivo e atividade no Congresso.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,900&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css">
+<link rel="stylesheet" href="css/edicao.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="ed-cab">
+<div class="hi">
+  <p class="hlbl"><a href="index.html" data-i18n="site_titulo">Acampamento Terra Livre e o Estado</a> · <span data-ui="hlbl">Dados por edição</span></p>
+  <h1 id="edTitulo">Acampamento Terra Livre</h1>
+  <p class="hsub" id="edResumo"></p>
+</div>
+</header>
+
+<nav id="menu" aria-label="Menu principal">
+  <button type="button" id="navToggle" class="nav-toggle" aria-expanded="false"><span></span></button>
+  <div class="ni" id="nav-itens">
+    <a href="index.html#sobre" data-ui="m_sobre">Sobre</a>
+    <a href="index.html#geral" data-ui="m_geral">Visão geral</a>
+    <a href="index.html#pede" data-ui="m_pede">O que o ATL pede</a>
+    <a href="index.html#programacao" data-ui="programacao">Programação</a>
+    <a href="index.html#executivo" data-ui="executivo">Executivo</a>
+    <a href="index.html#congresso" data-ui="congresso">Congresso</a>
+    <a href="index.html#contexto" data-ui="m_contexto">Contexto</a>
+    <a href="index.html#trechos" data-ui="m_trechos">Trechos</a>
+    <a href="index.html#metod" data-ui="m_metod">Metodologia</a>
+    <a href="index.html#equipe" data-ui="m_equipe">Equipe</a>
+  </div>
+</nav>
+
+<main id="conteudo" tabindex="-1">
+<noscript><p class="nota">Esta página precisa de JavaScript para mostrar os dados. This page needs JavaScript to show the data.</p></noscript>
+
+<p class="ed-volta"><a href="index.html#geral" data-ui="volta">Voltar à visão geral</a></p>
+<div class="blk" id="edAviso" hidden></div>
+<div class="ed-nav" id="edNav" role="navigation"></div>
+
+<div id="edCorpo" hidden>
+  <section class="blk" id="edFicha"></section>
+  <p class="ed-peq" id="edOriginal"></p>
+  <div class="pills ed-tabs" id="edTabs" role="tablist"></div>
+  <div class="ed-painel" id="painel-documentos" role="tabpanel" aria-labelledby="tab-documentos" tabindex="0"></div>
+  <div class="ed-painel" id="painel-programacao" role="tabpanel" aria-labelledby="tab-programacao" tabindex="0" hidden></div>
+  <div class="ed-painel" id="painel-executivo" role="tabpanel" aria-labelledby="tab-executivo" tabindex="0" hidden></div>
+  <div class="ed-painel" id="painel-congresso" role="tabpanel" aria-labelledby="tab-congresso" tabindex="0" hidden></div>
+</div>
+</main>
+
+<footer>
+  <div data-i18n="rodape_aviso"></div>
+  <div data-i18n="rodape_dados"></div>
+</footer>
+
+<script src="dados/atl.js"></script>
+<script src="dados/registros.js"></script>
+<script src="js/textos.js"></script>
+<script src="js/comum.js"></script>
+<script src="js/edicao.js"></script>
+</body>
+</html>
