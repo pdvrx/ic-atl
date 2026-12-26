@@ -3429,10 +3429,10 @@
  },
  "normas": {
   "placar": {
-   "favoravel_sem_decisao": 8,
+   "favoravel_sem_decisao": 9,
    "favoravel_por_ato": 6,
    "contrario": 10,
-   "pendente": 9,
+   "pendente": 8,
    "sem_desfecho": 3,
    "a_parte": 2
   },
@@ -3547,6 +3547,18 @@
      2020
     ],
     "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/mpv/mpv910.htm"
+   },
+   {
+    "id": "PDL177_2021",
+    "nome": "PDL 177/2021",
+    "ementa": "Autorização ao Presidente da República para denunciar a Convenção 169 da Organização Internacional do Trabalho, aprovada pelo Decreto Legislativo 143, de 20 de junho de 2002, e internalizada pelo Decreto 5.051, de 19 de Abril de 2004.",
+    "resumo": "Autorizaria o presidente a retirar o Brasil da Convenção 169 da OIT, que garante a consulta aos povos indígenas. Foi arquivado em 2023, porque o prazo para a saída tinha acabado em 2022.",
+    "resumo_en": "Would authorize the president to withdraw Brazil from ILO Convention 169, which guarantees consultation with Indigenous peoples. It was shelved in 2023 because the deadline for withdrawal had passed in 2022.",
+    "grupo": "favoravel_sem_decisao",
+    "anos": [
+     2022
+    ],
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2279486"
    },
    {
     "id": "DECRETO7056_2009",
@@ -3775,18 +3787,6 @@
      2018
     ],
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/132865"
-   },
-   {
-    "id": "PDL177_2021",
-    "nome": "PDL 177/2021",
-    "ementa": "Autorização ao Presidente da República para denunciar a Convenção 169 da Organização Internacional do Trabalho, aprovada pelo Decreto Legislativo 143, de 20 de junho de 2002, e internalizada pelo Decreto 5.051, de 19 de Abril de 2004.",
-    "resumo": "Autorizaria o presidente a retirar o Brasil da Convenção 169 da OIT, que garante a consulta aos povos indígenas.",
-    "resumo_en": "Would authorize the president to withdraw Brazil from ILO Convention 169, which guarantees consultation with Indigenous peoples.",
-    "grupo": "pendente",
-    "anos": [
-     2022
-    ],
-    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2279486"
    },
    {
     "id": "PL2633_2020",
