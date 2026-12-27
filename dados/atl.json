@@ -8,7 +8,7 @@
    "atividades": 235,
    "eventos_congresso": 282,
    "paragrafos_mensagens": 1281,
-   "normas": 64
+   "normas": 63
   }
  },
  "rotulos": {
@@ -3429,14 +3429,14 @@
  },
  "normas": {
   "placar": {
-   "favoravel_sem_decisao": 9,
+   "favoravel_sem_decisao": 10,
    "favoravel_por_ato": 6,
-   "contrario": 10,
-   "pendente": 8,
-   "sem_desfecho": 3,
+   "contrario": 11,
+   "pendente": 7,
+   "sem_desfecho": 1,
    "a_parte": 2
   },
-  "total_combatidas": 38,
+  "total_combatidas": 37,
   "lista": [
    {
     "id": "PEC38_1999",
@@ -3523,6 +3523,18 @@
      2013
     ],
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=564668"
+   },
+   {
+    "id": "PLS168_2018",
+    "nome": "PLS 168/2018",
+    "ementa": "Regulamenta o licenciamento ambiental previsto no inciso IV do § 1º do art. 225 da Constituição Federal e dispõe sobre a avaliação ambiental estratégica.",
+    "resumo": "Criaria regras gerais para o licenciamento ambiental e para a avaliação ambiental de políticas e planos. O Senado o arquivou em definitivo em 22 de dezembro de 2026, no fim da legislatura.",
+    "resumo_en": "Would set general rules for environmental licensing and for the environmental assessment of policies and plans. The Senate shelved it permanently on December 22, 2026, at the end of the legislative term.",
+    "grupo": "favoravel_sem_decisao",
+    "anos": [
+     2018
+    ],
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/132865"
    },
    {
     "id": "PLS654_2015",
@@ -3698,6 +3710,18 @@
     "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7957.htm"
    },
    {
+    "id": "PORTARIA2498_2011",
+    "nome": "Portaria 2.498/2011",
+    "ementa": null,
+    "resumo": "Regula a participação de estados e municípios no processo de demarcação de terras indígenas. Não foi localizada revogação, e a Funai ainda a citava em 2026.",
+    "resumo_en": "Regulates the participation of states and municipalities in the Indigenous land demarcation process. No repeal was found, and Funai still cited it in 2026.",
+    "grupo": "contrario",
+    "anos": [
+     2013
+    ],
+    "url": null
+   },
+   {
     "id": "PL7735_2014",
     "nome": "PL 7735/2014",
     "ementa": "Regulamenta o inciso II do § 1º e o § 4º do art. 225 da Constituição Federal, o Artigo 1, a alínea j do Artigo 8, a alínea c do Artigo 10, o Artigo 15 e os §§ 3º e 4º do Artigo 16 da Convenção sobre Diversidade Biológica, promulgada pelo Decreto nº 2.519, de 16 de março de 1998; dispõe sobre o acesso ao patrimônio genético, sobre a proteção e o acesso ao conhecimento tradicional associado e sobre a repartição de benefícios para conservação e uso sustentável da biodiversidade; revoga a Medida Provisória nº 2.186-16, de 23 de agosto de 2001; e dá outras providências.",
@@ -3709,6 +3733,18 @@
      2015
     ],
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=619150"
+   },
+   {
+    "id": "PORTARIA60_2015",
+    "nome": "Portaria 60/2015",
+    "ementa": null,
+    "resumo": "Define como a Funai, a Fundação Palmares, o Iphan e o Ministério da Saúde atuam no licenciamento ambiental feito pelo Ibama. Substituiu a Portaria 419/2011. Não foi localizada revogação, e o Iphan ainda a usava como base em novembro de 2025.",
+    "resumo_en": "Defines how Funai, the Palmares Foundation, Iphan and the Ministry of Health take part in environmental licensing by Ibama. It replaced Ordinance 419/2011. No repeal was found, and Iphan still relied on it in November 2025.",
+    "grupo": "contrario",
+    "anos": [
+     2015
+    ],
+    "url": "https://www.gov.br/iphan/pt-br/patrimonio-cultural/licenciamento-ambiental/Portaria_Interministerial_60_de_24_de_marco_de_2015.pdf/@@display-file/file"
    },
    {
     "id": "PL3729_2004",
@@ -3727,17 +3763,22 @@
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=257161"
    },
    {
-    "id": "PL490_2007",
-    "nome": "PL 490/2007",
+    "id": "LEI14701_2023",
+    "nome": {
+     "pt": "PL 490/2007 (atual Lei 14.701/2023)",
+     "en": "PL 490/2007 (now Law 14.701/2023)"
+    },
     "ementa": "Regulamenta o art. 231 da Constituição Federal, para dispor sobre o reconhecimento, a demarcação, o uso e a gestão de terras indígenas; e altera as Leis nºs 11.460, de 21 de março de 2007, 4.132, de 10 de setembro de 1962, e 6.001, de 19 de dezembro de 1973.",
-    "resumo": "Muda as regras de demarcação, uso e gestão das terras indígenas e adota o marco temporal. Deu origem à Lei 14.701/2023.",
-    "resumo_en": "Changes the rules for the demarcation, use and management of Indigenous lands and adopts the time-frame thesis (marco temporal). It became Law 14.701/2023.",
+    "resumo": "Lei do marco temporal, que muda as regras de demarcação, uso e gestão das terras indígenas. Exigia, em regra, que a terra estivesse ocupada em 5 de outubro de 1988. Em dezembro de 2025, o STF considerou essa exigência inconstitucional; o resto da lei segue em vigor, com mudanças feitas pelo tribunal, e ainda há recursos a julgar.",
+    "resumo_en": "The time-frame law (marco temporal), which changes the rules for the demarcation, use and management of Indigenous lands. As a rule, it required land to have been occupied on October 5, 1988. In December 2025 the STF (Supreme Court) found this requirement unconstitutional; the rest of the law remains in force, with changes made by the court, and appeals are still pending.",
     "grupo": "contrario",
     "anos": [
      2019,
-     2022
+     2022,
+     2024,
+     2025
     ],
-    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=345311"
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14701.htm"
    },
    {
     "id": "PL6299_2002",
@@ -3752,19 +3793,6 @@
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=46249"
    },
    {
-    "id": "LEI14701_2023",
-    "nome": "Lei 14.701/2023",
-    "ementa": "Regulamenta o art. 231 da Constituição Federal, para dispor sobre o reconhecimento, a demarcação, o uso e a gestão de terras indígenas; e altera as Leis nºs 11.460, de 21 de março de 2007, 4.132, de 10 de setembro de 1962, e 6.001, de 19 de dezembro de 1973.",
-    "resumo": "Lei do marco temporal: exige, em regra, que a terra estivesse ocupada em 5 de outubro de 1988 para ser reconhecida como indígena. O STF julgou ações sobre ela em dezembro de 2025.",
-    "resumo_en": "The time-frame law (marco temporal): as a rule, land must have been occupied on October 5, 1988 to be recognized as Indigenous. The STF ruled on cases about it in December 2025.",
-    "grupo": "contrario",
-    "anos": [
-     2024,
-     2025
-    ],
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14701.htm"
-   },
-   {
     "id": "PEC187_2016",
     "nome": "PEC 187/2016",
     "ementa": "Acrescenta o §8º ao art. 231 da Constituição Federal de 1988, a fim de permitir às comunidades indígenas praticar atividades agropecuárias e florestais em suas terras, bem como, comercializar aquilo que foi produzido e gerenciar sua renda.",
@@ -3775,18 +3803,6 @@
      2017
     ],
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2077621"
-   },
-   {
-    "id": "PLS168_2018",
-    "nome": "PLS 168/2018",
-    "ementa": "Regulamenta o licenciamento ambiental previsto no inciso IV do § 1º do art. 225 da Constituição Federal e dispõe sobre a avaliação ambiental estratégica.",
-    "resumo": "Criaria regras gerais para o licenciamento ambiental e para a avaliação ambiental de políticas e planos.",
-    "resumo_en": "Would set general rules for environmental licensing and for the environmental assessment of policies and plans.",
-    "grupo": "pendente",
-    "anos": [
-     2018
-    ],
-    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/132865"
    },
    {
     "id": "PL2633_2020",
@@ -3863,35 +3879,14 @@
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/160960"
    },
    {
-    "id": "PORTARIA2498_2011",
-    "nome": "Portaria 2.498/2011",
-    "ementa": null,
-    "resumo": "Regula a participação de estados e municípios no processo de demarcação de terras indígenas.",
-    "resumo_en": "Regulates the participation of states and municipalities in the Indigenous land demarcation process.",
-    "grupo": "sem_desfecho",
-    "anos": [
-     2013
-    ],
-    "url": null
-   },
-   {
-    "id": "PORTARIA60_2015",
-    "nome": "Portaria 60/2015",
-    "ementa": null,
-    "resumo": "Define como a Funai, a Fundação Palmares, o Iphan e o Ministério da Saúde atuam no licenciamento ambiental feito pelo Ibama. Substituiu a Portaria 419/2011.",
-    "resumo_en": "Defines how Funai, the Palmares Foundation, Iphan and the Ministry of Health take part in environmental licensing by Ibama. It replaced Ordinance 419/2011.",
-    "grupo": "sem_desfecho",
-    "anos": [
-     2015
-    ],
-    "url": "https://www.gov.br/iphan/pt-br/patrimonio-cultural/licenciamento-ambiental/Portaria_Interministerial_60_de_24_de_marco_de_2015.pdf/@@display-file/file"
-   },
-   {
     "id": "NAOID_PL2699",
-    "nome": "PL 2699 (não identificado)",
+    "nome": {
+     "pt": "PL 2699 (não identificado)",
+     "en": "PL 2699 (not identified)"
+    },
     "ementa": null,
-    "resumo": "O ATL de 2022 o descreve como projeto sobre o Estatuto do Desarmamento e o porte de armas. A pesquisa não encontrou projeto com esse número e assunto.",
-    "resumo_en": "The 2022 ATL describes it as a bill on the Disarmament Statute and the carrying of firearms. The project found no bill with this number and subject.",
+    "resumo": "O ATL de 2022 o descreve como projeto sobre o Estatuto do Desarmamento e o porte de armas. A pesquisa não encontrou projeto com esse número e assunto. Pode ser o PL 3723/2019, sobre armas, mas não há fonte que confirme.",
+    "resumo_en": "The 2022 ATL describes it as a bill on the Disarmament Statute and the carrying of firearms. The project found no bill with this number and subject. It may be bill PL 3723/2019, on firearms, but no source confirms this.",
     "grupo": "sem_desfecho",
     "anos": [
      2022
