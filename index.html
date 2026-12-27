@@ -66,6 +66,13 @@
 .n-nome{font-weight:600;font-size:15px;}
 .n-em{font-size:14px;color:#3F4C5D;}
 .n-lado{font-size:13.5px;color:var(--cinza);}
+.achados{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
+.achado{display:flex;flex-direction:column;gap:8px;background:#fff;border:1px solid var(--areia);border-radius:12px;padding:22px 24px;}
+.achado .cnum{color:var(--terra);}
+.achado h3{font-size:18px;line-height:1.35;}
+.achado p{font-size:15px;line-height:1.6;}
+.achado .ressalva{font-size:14px;color:var(--cinza);}
+.achado a{margin-top:auto;padding:6px 0;font-size:14.5px;font-weight:600;}
 .equipe{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;}
 .pessoa{border:1px solid var(--areia);border-radius:10px;padding:20px;background:#fff;}
 .pnome{font-weight:600;font-size:16px;line-height:1.35;}
@@ -73,6 +80,7 @@
 .pessoa a{display:inline-block;margin-top:8px;font-size:14px;font-weight:500;}
 @media(max-width:900px){.filtros{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media(max-width:620px){
+  .achados{grid-template-columns:minmax(0,1fr);}
   .grade{grid-template-columns:1fr 1fr;}
   .normas li{grid-template-columns:minmax(0,1fr);}
   .calor tbody th{min-width:118px;max-width:130px;font-size:13px;}
@@ -80,7 +88,7 @@
 </style>
 </head>
 <body>
-<a class="pular" href="#sobre">Ir para o conteúdo</a>
+<a class="pular" href="#achados">Ir para o conteúdo</a>
 
 <header>
 <div class="hi">
@@ -130,6 +138,12 @@
 <main>
 <noscript><p class="nota">Este site precisa de JavaScript para mostrar os dados. This site needs JavaScript to show the data.</p></noscript>
 <div id="erro-dados"></div>
+
+<section class="sec" id="achados">
+  <h2 class="stit" data-i18n="achados_t"></h2>
+  <p class="ssub" data-i18n="achados_sub"></p>
+  <ol class="achados" id="achados-lista"></ol>
+</section>
 
 <section class="sec" id="sobre">
   <h2 class="stit" data-i18n="sobre_t">Sobre o site e os dados</h2>

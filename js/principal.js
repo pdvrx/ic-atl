@@ -47,7 +47,19 @@
       placar: 'Situação atual das normas combatidas', placar_sub: '{0} normas', normas_lista: 'Lista das normas combatidas', kappa_ver: 'Ver a concordância em cada variável', ementa: 'Ementa oficial', normas_lista_sub: 'Escolha uma situação para filtrar.', desfecho: 'Situação', citada: 'Edições que a citam', abrir_norma: 'Abrir a norma', nova_aba: 'abre em nova aba',
       buscar: 'Buscar no texto', buscar_ex: 'Ex.: demarcação', limpar: 'Limpar filtros', achados: '{0} de {1} trechos', nada: 'Nenhum trecho com esses filtros. Tente outra palavra ou limpe os filtros.', anterior: 'Anterior', proxima: 'Próxima', pagina: 'Página {0} de {1}', ver_edicao: 'Ver a edição', ver_doc: 'Documento original', t_princ: 'tema principal',
       kappa_leg: 'Concordância entre a classificação e o pesquisador', banco: 'Banco', variavel: 'Variável', casos: 'Casos', kappa: 'Kappa', ic: 'Intervalo de 95%', a: 'a',
-      sem_antes: 'Sem fonte nas edições de {0} a {1}.', sem_grafico: 'O gráfico não carregou. Os mesmos dados estão na tabela.', carregando: 'Carregando o gráfico.', sem_numero: 'sem número', bx_edicoes: 'Edições', bx_trechos: 'Trechos dos documentos', bx_atividades: 'Programação do acampamento', bx_encontros: 'Encontros com o executivo', bx_congresso: 'Atividades do Congresso', bx_normas: 'Normas combatidas', bx_linhas: '{0} linhas',
+      sem_antes: 'Sem fonte nas edições de {0} a {1}.', sem_grafico: 'O gráfico não carregou. Os mesmos dados estão na tabela.', carregando: 'Carregando o gráfico.', sem_numero: 'sem número', ac1_t: 'Terra é o tema que mais aparece nos documentos',
+      ac1: 'É o tema principal de {0} dos {1} trechos. Lidera sozinha em {2} das {3} edições e divide a liderança em outras {4}.',
+      ac2_t: 'O governo federal é o destinatário mais frequente do ATL',
+      ac2: '{0} dos {1} trechos têm o executivo federal como destinatário principal.',
+      ac3_t: 'Na semana do ATL, o executivo registra mais encontros com o movimento',
+      ac3: 'Fora do acampamento, foram {0} encontros nas semanas do ATL e {1} nas semanas comuns, de {2} a {3}. O número acima compara a média por dia útil (intervalo de 95%: {4} a {5}).',
+      ac3_r: 'Os encontros coincidem no tempo com o ATL. Isso não prova que ele os causou.',
+      ac4_t: 'No Congresso, há mais atividades com lideranças indígenas; as deliberações quase não mudam',
+      ac4_n: '{0} contra {1}',
+      ac4: 'Atividades com lideranças ou organizações indígenas entre os participantes: {0} na semana do ATL e {1} na semana comum. Deliberações sobre as normas acompanhadas: {2} e {3}.',
+      ac4_r: 'São números pequenos, somados em {0} edições.',
+      ac_ver_temas: 'Ver os temas', ac_ver_destinatarios: 'Ver os destinatários', ac_ver_executivo: 'Ver os encontros', ac_ver_congresso: 'Ver o Congresso',
+      bx_edicoes: 'Edições', bx_trechos: 'Trechos dos documentos', bx_atividades: 'Programação do acampamento', bx_encontros: 'Encontros com o executivo', bx_congresso: 'Atividades do Congresso', bx_normas: 'Normas combatidas', bx_linhas: '{0} linhas',
       arraste: 'Arraste a tabela para o lado para ver todas as colunas.',
       eq_orient: 'Orientador', eq_orient_af: 'Departamento de Ciências Sociais, Universidade Federal de Viçosa', eq_bols: 'Pesquisador bolsista (PIBIC)', eq_bols_af: 'Graduação, Universidade Federal de Viçosa', lattes: 'Currículo Lattes',
       
@@ -84,7 +96,19 @@
       placar: 'Current status of the opposed measures', placar_sub: '{0} measures', normas_lista: 'List of opposed measures', kappa_ver: 'See the agreement for each variable', ementa: 'Official summary (in Portuguese)', normas_lista_sub: 'Choose a status to filter.', desfecho: 'Status', citada: 'Editions citing it', abrir_norma: 'Open the measure', nova_aba: 'opens in a new tab',
       buscar: 'Search the text (in Portuguese)', buscar_ex: 'E.g. demarcação', limpar: 'Clear filters', achados: '{0} of {1} passages', nada: 'No passages match these filters. Try another word or clear the filters.', anterior: 'Previous', proxima: 'Next', pagina: 'Page {0} of {1}', ver_edicao: 'View the edition', ver_doc: 'Original document', t_princ: 'main theme',
       kappa_leg: 'Agreement between the classification and the researcher', banco: 'Database', variavel: 'Variable', casos: 'Cases', kappa: 'Kappa', ic: '95% interval', a: 'to',
-      sem_antes: 'No source for the {0} to {1} editions.', sem_grafico: 'The chart did not load. The same data are in the table.', carregando: 'Loading the chart.', sem_numero: 'no number', bx_edicoes: 'Editions', bx_trechos: 'Passages from the documents', bx_atividades: 'Camp program', bx_encontros: 'Meetings with the executive', bx_congresso: 'Congress activities', bx_normas: 'Opposed measures', bx_linhas: '{0} rows',
+      sem_antes: 'No source for the {0} to {1} editions.', sem_grafico: 'The chart did not load. The same data are in the table.', carregando: 'Loading the chart.', sem_numero: 'no number', ac1_t: 'Land is the most frequent topic in the documents',
+      ac1: 'It is the main topic of {0} of the {1} passages. It leads alone in {2} of the {3} editions and shares the lead in another {4}.',
+      ac2_t: 'The federal government is the ATL’s most frequent addressee',
+      ac2: '{0} of the {1} passages have the federal executive as their main addressee.',
+      ac3_t: 'In the ATL week, the executive records more meetings with the movement',
+      ac3: 'Outside the camp, there were {0} meetings in ATL weeks and {1} in ordinary weeks, from {2} to {3}. The figure above compares the average per working day (95% interval: {4} to {5}).',
+      ac3_r: 'The meetings coincide in time with the ATL. This does not prove that it caused them.',
+      ac4_t: 'In Congress, there are more activities with Indigenous leaders; deliberations hardly change',
+      ac4_n: '{0} versus {1}',
+      ac4: 'Activities with Indigenous leaders or organizations among the participants: {0} in the ATL week and {1} in the ordinary week. Deliberations on the measures tracked: {2} and {3}.',
+      ac4_r: 'These are small numbers, added up over {0} editions.',
+      ac_ver_temas: 'See the topics', ac_ver_destinatarios: 'See the addressees', ac_ver_executivo: 'See the meetings', ac_ver_congresso: 'See Congress',
+      bx_edicoes: 'Editions', bx_trechos: 'Passages from the documents', bx_atividades: 'Camp program', bx_encontros: 'Meetings with the executive', bx_congresso: 'Congress activities', bx_normas: 'Opposed measures', bx_linhas: '{0} rows',
       arraste: 'Drag the table sideways to see every column.',
       eq_orient: 'Advisor', eq_orient_af: 'Department of Social Sciences, Federal University of Viçosa (UFV)', eq_bols: 'Research fellow (PIBIC)', eq_bols_af: 'Undergraduate, Federal University of Viçosa (UFV)', lattes: 'Lattes CV',
       
@@ -624,6 +648,22 @@
     el('normas-rol').scrollTop = 0;
   }
 
+  /* achados do topo, escolhidos pelo pesquisador; os números saem dos dados */
+  function achados() {
+    var T = (window.ATL_REGISTROS || {}).trechos || [], n = T.length, C = A.congresso_total, r = A.executivo_razao;
+    var p = A.executivo_periodos.filter(function (x) { return x.id === r.periodo; })[0], q = periodo(r.periodo);
+    var terra = T.filter(function (t) { return t.tema === 'terra_territorio'; }).length, exec = T.filter(function (t) { return t.destinatario === 'executivo_federal'; }).length;
+    var lidera = E.filter(function (e) { return e.tema_lidera.indexOf('terra_territorio') >= 0; }), so = lidera.filter(function (e) { return e.tema_lidera.length === 1; }).length;
+    el('achados-lista').innerHTML = [
+      ['temas', pct(terra, n), u('ac1_t'), u('ac1', num(terra), num(n), so, E.length, lidera.length - so), ''],
+      ['destinatarios', pct(exec, n), u('ac2_t'), u('ac2', num(exec), num(n)), ''],
+      ['executivo', u('vezes', num(r.valor, 1)), u('ac3_t'), u('ac3', num(p.fora_atl), num(p.fora_controle), q[0], q[1], num(r.ic_inf, 1), num(r.ic_sup, 1)), u('ac3_r')],
+      ['congresso', u('ac4_n', C.interlocucao_atl, C.interlocucao_controle), u('ac4_t'), u('ac4', C.interlocucao_atl, C.interlocucao_controle, C.deliberacao_atl, C.deliberacao_controle), u('ac4_r', C.edicoes)]
+    ].map(function (d) {
+      return '<li class="achado"><span class="cnum">' + esc(d[1]) + '</span><h3>' + esc(d[2]) + '</h3><p>' + esc(d[3]) + '</p>' + (d[4] ? '<p class="ressalva">' + esc(d[4]) + '</p>' : '') + '<a href="#' + d[0] + '">' + u('ac_ver_' + d[0]) + '</a></li>';
+    }).join('');
+  }
+
   /* tabelas em CSV, gravadas por scripts/site/gerar_dados.py */
   function baixar() {
     var R = window.ATL_REGISTROS || {}, n = function (k) { return num((R[k] || []).length); };
@@ -713,7 +753,7 @@
   } else {
     ligarTrechos();
     /* cada seção é registrada à parte: um problema em uma não impede as outras */
-    [geral, grade, temas, destinatarios, etapas, tom, programacao, executivo, congresso, mensagens, orcamento, comparacao, normas, validacao, baixar, filtrosTrechos].forEach(S.aoTrocarIdioma);
+    [geral, grade, temas, destinatarios, etapas, tom, programacao, executivo, congresso, mensagens, orcamento, comparacao, normas, validacao, baixar, achados, filtrosTrechos].forEach(S.aoTrocarIdioma);
     if (estreita.addEventListener) estreita.addEventListener('change', function () { if (window.aoChart) window.aoChart(); });
     window.aoChart = function () { [umTema, tom, executivo, congresso, mensagens, orcamento].forEach(function (f) { f(); }); };
     if (window.chartEstado === 'espera') setTimeout(function () { if (window.chartEstado === 'espera') { window.chartEstado = 'falha'; window.aoChart(); } }, 8000);
