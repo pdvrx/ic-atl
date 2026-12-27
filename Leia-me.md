@@ -47,6 +47,7 @@ Site com os dados da pesquisa sobre o Acampamento Terra Livre (ATL) e a sua rela
 | `dados/atl.json` | Totais e contagens por edição, normas, Mensagens, orçamento e concordância. |
 | `dados/atl.js` | O mesmo conteúdo de `atl.json`, no formato que as páginas leem. |
 | `dados/registros.js` | Os registros um a um: trechos, atividades, encontros e atividades do Congresso. |
+| `dados/csv/` | Seis tabelas para baixar: edições, trechos, programação, encontros, Congresso e normas. Separadas por ponto e vírgula. |
 | `css/`, `js/` | Aparência, textos e gráficos das páginas. |
 
 Para ver no computador, baixe o repositório e abra `index.html`. Sem internet, os gráficos podem não carregar.

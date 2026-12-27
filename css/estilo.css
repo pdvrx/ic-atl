@@ -77,7 +77,13 @@ hr.div{border:none;border-top:1px solid var(--areia);margin-bottom:28px;}
 .clbl{font-size:13px;line-height:1.4;color:var(--cinza);}
 .cnum{font-family:'Playfair Display',Georgia,serif;font-size:34px;font-weight:700;line-height:1.15;}
 .cdet{font-size:13px;line-height:1.45;color:var(--cinza);}
-.card.eco .cnum{color:var(--eco);}.card.nao .cnum{color:var(--nao);}.card.rev .cnum{color:var(--rev);}.card.ass .cnum{color:var(--ass);}
+.card.eco .cnum{color:var(--eco);}.card.nao .cnum{color:var(--nao);}.card.rev .cnum{color:var(--rev);}.card.ass .cnum{color:var(--ass);}.card.atl .cnum{color:var(--ocre);}.card.comum .cnum{color:#566373;}
+.nav-marca{display:none;}
+.arraste{display:none;}
+.baixar{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;margin-top:14px;}
+.baixar a{display:block;height:100%;border:1px solid var(--areia);border-radius:8px;padding:11px 14px;text-decoration:none;font-weight:600;font-size:15px;}
+.baixar a:hover,.baixar a:focus-visible{border-color:var(--terra);background:#F3F6FA;}
+.baixar small{display:block;font-weight:400;font-size:13px;color:var(--cinza);}
 .g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-bottom:28px;}
 .g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-bottom:28px;}
 .blk{background:#fff;border:1px solid var(--areia);border-radius:12px;padding:24px;min-width:0;margin-bottom:28px;}
@@ -102,7 +108,7 @@ hr.div{border:none;border-top:1px solid var(--areia);margin-bottom:28px;}
 .bi{display:flex;flex-direction:column;gap:3px;}
 .bil{font-size:14px;line-height:1.35;display:flex;justify-content:space-between;gap:12px;}
 .btr{background:#E9EEF3;border-radius:0 4px 4px 0;height:10px;overflow:hidden;}
-.bfi{height:100%;border-radius:0 4px 4px 0;background:var(--ocre);}
+.bfi{height:100%;border-radius:0 4px 4px 0;background:var(--terra);}
 .bva{font-size:13px;color:var(--cinza);white-space:nowrap;font-variant-numeric:lining-nums tabular-nums;}
 
 /* tabelas */
@@ -147,6 +153,8 @@ footer a:hover{color:var(--palha);}
 
 @media(max-width:1080px){
   nav{height:54px;padding:0 18px;display:flex;align-items:center;justify-content:flex-end;}
+  nav .nav-marca{display:block;margin-right:auto;padding:0 50px 0 0;border:none;background:none;text-transform:none;letter-spacing:0;font-family:'Playfair Display',Georgia,serif;font-size:17px;font-weight:700;color:var(--noite);}
+  nav .nav-marca:hover{background:none;}
   .nav-toggle{display:block;position:absolute;top:5px;right:10px;width:44px;height:44px;background:transparent;border:none;cursor:pointer;}
   .nav-toggle span,.nav-toggle span::before,.nav-toggle span::after{content:'';position:absolute;width:26px;height:2px;background:var(--noite);transition:transform .25s ease,background .25s ease;}
   .nav-toggle span{top:21px;left:9px;}
@@ -190,6 +198,7 @@ footer a:hover{color:var(--palha);}
   html{scroll-behavior:auto;}
   *,*::before,*::after{transition:none!important;animation:none!important;}
 }
+@media(max-width:620px){.arraste{display:block;font-size:13px;color:var(--cinza);margin:0 0 6px;}}
 @media print{nav,.pills,.nav-toggle{display:none;}.blk,.card{break-inside:avoid;}}
 .prosa ul+p,.prosa .tb+p{margin-top:12px;}
 .prosa p+.tb{margin-top:10px;}

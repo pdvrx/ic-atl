@@ -7,18 +7,21 @@
 
   /* ── Cores ───────────────────────────────────────────────────────────────
      Ordem conferida para daltonismo (pares vizinhos) e contraste no branco. */
-  var PAL = ['#C8371F', '#2F66A8', '#C98F00', '#8552B0', '#1B8461', '#D0609F'];
-  var ATLC = PAL[0], CTRL = PAL[1], ACAMP = PAL[2], NEUTRA = '#7C8896';
+  /* Cada cor tem um sentido: vermelho = semana do ATL; cinza = semana comum; ocre = no acampamento; azul-escuro = contagem simples.
+     PAL colore temas e governos nas fichas; TONS, o gráfico de tom. Nenhuma das duas usa o vermelho. */
+  var PAL = ['#A85B14', '#2F66A8', '#C98F00', '#8552B0', '#1B8461', '#D0609F'];
+  var TONS = ['#00809A', '#C98F00', '#8A3A7A'];
+  var ATLC = '#C8371F', CTRL = '#8794A3', ACAMP = '#C98F00', UNICA = '#1F3A68', NEUTRA = '#7C8896';
   var TINTA = '#0E1828', CINZA = '#4C596A', LINHA = '#E5EAF0';
 
   var UI = {
     pt: {
       m_sobre: 'Sobre', m_geral: 'Visão geral', m_pede: 'O que o ATL pede', m_temas: 'Temas', m_dest: 'Destinatários', m_etapas: 'Etapas', m_tom: 'Tom',
       m_prog: 'Programação', m_exec: 'Executivo', m_cong: 'Congresso', m_ctx: 'Contexto', m_mensagens: 'Agenda', m_orcamento: 'Orçamento', m_normas: 'Normas',
-      m_trechos: 'Trechos', m_metod: 'Metodologia', m_equipe: 'Equipe', nav: 'Seções do site',
+      m_trechos: 'Trechos', m_metod: 'Metodologia', m_equipe: 'Equipe', marca: 'ATL e o Estado', nav: 'Seções do site',
       atualizado: 'Dados preliminares, atualizados em {0}', erro: 'Os dados não carregaram. Confira se a pasta "dados" está ao lado desta página.',
       edicoes: 'Edições', documentos: 'Documentos', trechos: 'Trechos classificados', atividades: 'Atividades de programação', eventos: 'Atividades do Congresso', par_mensagens: 'Parágrafos das Mensagens', normas: 'Normas acompanhadas',
-      d_edicoes: 'de {0} a {1}', d_documentos: 'documentos finais, cartas, declarações e manifestos', d_trechos: 'parágrafos ou itens de lista', d_atividades: 'edições de {0}', d_eventos: 'semana do ATL e controle', d_par_mensagens: 'sobre povos indígenas, de {0} a {1}', d_normas: '{0} delas combatidas pelo ATL',
+      d_edicoes: 'de {0} a {1}', d_documentos: 'documentos finais, cartas, declarações e manifestos', d_trechos: 'parágrafos ou itens de lista', d_atividades: 'edições de {0}', d_eventos: 'semana do ATL e semana comum', d_par_mensagens: 'sobre povos indígenas, de {0} a {1}', d_normas: '{0} delas combatidas pelo ATL',
       grade_t: 'Edições do ATL', grade_sub: 'Escolha o que a cor mostra. Clique em uma ficha para abrir a edição. Os trechos sem tema não contam para o tema que lidera.', grade_sel: 'Colorir por',
       c_tema: 'Tema que lidera', c_governo: 'Governo', c_exec: 'Encontros com o executivo',
       presencial: 'presencial', virtual: 'virtual', sem_fonte: 'sem fonte', zero: 'zero', empate: 'empate', edicao_n: '{0}ª',
@@ -36,7 +39,7 @@
       ex_acamp: 'Encontros no acampamento, por edição', ex_acamp_sub: 'Número de encontros registrados nas agendas.', ex_fora: 'Encontros fora do acampamento, por edição', ex_fora_sub: 'Semana do ATL e semana comum. Os dias úteis de cada uma estão na tabela.',
       s_atl: 'Semana do ATL', s_ctrl: 'Semana comum', s_acamp: 'No acampamento', dias_atl: 'Dias úteis, ATL', dias_ctrl: 'Dias úteis, comum', encontros: 'Encontros',
       org: 'Organização indígena', povo: 'Povo, comunidade ou liderança', nao_diz: 'Não diz', q_atl: 'Fora, semana do ATL', q_ctrl: 'Fora, semana comum', q_acamp: 'No acampamento', q_registro: 'Quem o registro cita', ex_quem_obs: 'Porcentagem dos encontros de cada grupo.',
-      cg_int: 'Interlocução, no total', cg_del: 'Deliberação, no total', cg_int_ed: 'Interlocução, por edição', cg_del_ed: 'Deliberação, por edição', cg_ed_sub: 'Número de atividades. Os gráficos de interlocução e de deliberação usam a mesma escala.', cg_sub: 'Número de atividades em {0} edições', s_controle: 'Controle', 
+      cg_int: 'Interlocução, no total', cg_del: 'Deliberação, no total', cg_int_ed: 'Interlocução, por edição', cg_del_ed: 'Deliberação, por edição', cg_ed_sub: 'Número de atividades. Os gráficos de interlocução e de deliberação usam a mesma escala.', cg_sub: 'Número de atividades em {0} edições', s_controle: 'Semana comum', 
       msg_g: 'Espaço dos povos indígenas na Mensagem', msg_g_sub: 'Parágrafos sobre povos indígenas a cada mil parágrafos, por ano da Mensagem.', por_mil: 'Por mil parágrafos', par_ind: 'Sobre povos indígenas', par_tot: 'Total de parágrafos',
       orc_g: 'Orçamento proposto e valor pago', orc_sub: 'Funai, Ministério dos Povos Indígenas e saúde indígena. Milhões de reais, em valores de 2026.', orc_terra: 'Orçamento de terra e território', orc_terra_sub: 'Só as ações cujo tema principal é terra. Milhões de reais, em valores de 2026. A escala é outra.',
       proposta: 'Proposta do governo', pago: 'Pago', parcial: 'parcial', milhoes: 'R$ milhões', gov_proposta: 'Governo que enviou a proposta',
@@ -44,17 +47,18 @@
       placar: 'Situação atual das normas combatidas', placar_sub: '{0} normas', normas_lista: 'Lista das normas combatidas', kappa_ver: 'Ver a concordância em cada variável', ementa: 'Ementa oficial', normas_lista_sub: 'Escolha uma situação para filtrar.', desfecho: 'Situação', citada: 'Edições que a citam', abrir_norma: 'Abrir a norma', nova_aba: 'abre em nova aba',
       buscar: 'Buscar no texto', buscar_ex: 'Ex.: demarcação', limpar: 'Limpar filtros', achados: '{0} de {1} trechos', nada: 'Nenhum trecho com esses filtros. Tente outra palavra ou limpe os filtros.', anterior: 'Anterior', proxima: 'Próxima', pagina: 'Página {0} de {1}', ver_edicao: 'Ver a edição', ver_doc: 'Documento original', t_princ: 'tema principal',
       kappa_leg: 'Concordância entre a classificação e o pesquisador', banco: 'Banco', variavel: 'Variável', casos: 'Casos', kappa: 'Kappa', ic: 'Intervalo de 95%', a: 'a',
-      sem_antes: 'Sem fonte nas edições de {0} a {1}.', sem_grafico: 'O gráfico não carregou. Os mesmos dados estão na tabela.', carregando: 'Carregando o gráfico.', sem_numero: 'sem número',
+      sem_antes: 'Sem fonte nas edições de {0} a {1}.', sem_grafico: 'O gráfico não carregou. Os mesmos dados estão na tabela.', carregando: 'Carregando o gráfico.', sem_numero: 'sem número', bx_edicoes: 'Edições', bx_trechos: 'Trechos dos documentos', bx_atividades: 'Programação do acampamento', bx_encontros: 'Encontros com o executivo', bx_congresso: 'Atividades do Congresso', bx_normas: 'Normas combatidas', bx_linhas: '{0} linhas',
+      arraste: 'Arraste a tabela para o lado para ver todas as colunas.',
       eq_orient: 'Orientador', eq_orient_af: 'Departamento de Ciências Sociais, Universidade Federal de Viçosa', eq_bols: 'Pesquisador bolsista (PIBIC)', eq_bols_af: 'Graduação, Universidade Federal de Viçosa', lattes: 'Currículo Lattes',
       
     },
     en: {
       m_sobre: 'About', m_geral: 'Overview', m_pede: 'What the ATL asks', m_temas: 'Themes', m_dest: 'Addressees', m_etapas: 'Stages', m_tom: 'Tone',
       m_prog: 'Program', m_exec: 'Executive', m_cong: 'Congress', m_ctx: 'Context', m_mensagens: 'Agenda', m_orcamento: 'Budget', m_normas: 'Legal measures',
-      m_trechos: 'Passages', m_metod: 'Methodology', m_equipe: 'Team', nav: 'Site sections',
+      m_trechos: 'Passages', m_metod: 'Methodology', m_equipe: 'Team', marca: 'The ATL and the State', nav: 'Site sections',
       atualizado: 'Preliminary data, updated on {0}', erro: 'The data did not load. Check that the "dados" folder is next to this page.',
       edicoes: 'Editions', documentos: 'Documents', trechos: 'Classified passages', atividades: 'Program activities', eventos: 'Congress activities', par_mensagens: 'Paragraphs in the Messages', normas: 'Legal measures tracked',
-      d_edicoes: 'from {0} to {1}', d_documentos: 'final documents, letters, declarations and manifestos', d_trechos: 'paragraphs or list items', d_atividades: '{0} editions', d_eventos: 'ATL week and control', d_par_mensagens: 'on Indigenous peoples, from {0} to {1}', d_normas: '{0} of them opposed by the ATL',
+      d_edicoes: 'from {0} to {1}', d_documentos: 'final documents, letters, declarations and manifestos', d_trechos: 'paragraphs or list items', d_atividades: '{0} editions', d_eventos: 'ATL week and ordinary week', d_par_mensagens: 'on Indigenous peoples, from {0} to {1}', d_normas: '{0} of them opposed by the ATL',
       grade_t: 'ATL editions', grade_sub: 'Choose what the color shows. Click a tile to open the edition. Passages with no theme do not count toward the leading theme.', grade_sel: 'Color by',
       c_tema: 'Leading theme', c_governo: 'Government', c_exec: 'Meetings with the executive',
       presencial: 'in person', virtual: 'online', sem_fonte: 'no source', zero: 'zero', empate: 'tie', edicao_n: 'no. {0}',
@@ -72,7 +76,7 @@
       ex_acamp: 'Meetings at the camp, by edition', ex_acamp_sub: 'Number of meetings recorded in the public calendars.', ex_fora: 'Meetings outside the camp, by edition', ex_fora_sub: 'ATL week and ordinary week. The working days in each are in the table.',
       s_atl: 'ATL week', s_ctrl: 'Ordinary week', s_acamp: 'At the camp', dias_atl: 'Working days, ATL', dias_ctrl: 'Working days, ordinary', encontros: 'Meetings',
       org: 'Indigenous organization', povo: 'People, community or leader', nao_diz: 'Not stated', q_atl: 'Elsewhere, ATL week', q_ctrl: 'Elsewhere, ordinary week', q_acamp: 'At the camp', q_registro: 'Who the record names', ex_quem_obs: 'Percentage of the meetings in each group.',
-      cg_int: 'Dialogue, overall', cg_del: 'Deliberation, overall', cg_int_ed: 'Dialogue, by edition', cg_del_ed: 'Deliberation, by edition', cg_ed_sub: 'Number of activities. The dialogue and deliberation charts share the same scale.', cg_sub: 'Number of activities in {0} editions', s_controle: 'Control', 
+      cg_int: 'Dialogue, overall', cg_del: 'Deliberation, overall', cg_int_ed: 'Dialogue, by edition', cg_del_ed: 'Deliberation, by edition', cg_ed_sub: 'Number of activities. The dialogue and deliberation charts share the same scale.', cg_sub: 'Number of activities in {0} editions', s_controle: 'Ordinary week', 
       msg_g: 'Space given to Indigenous peoples in the Message', msg_g_sub: 'Paragraphs on Indigenous peoples per thousand paragraphs, by year of the Message.', por_mil: 'Per thousand paragraphs', par_ind: 'On Indigenous peoples', par_tot: 'All paragraphs',
       orc_g: 'Proposed budget and amount paid', orc_sub: 'Funai, Ministry of Indigenous Peoples and Indigenous health. Millions of reais, at 2026 prices.', orc_terra: 'Budget for land and territory', orc_terra_sub: 'Only budget lines whose main theme is land. Millions of reais, at 2026 prices. The scale is different.',
       proposta: 'Government proposal', pago: 'Paid', parcial: 'partial', milhoes: 'R$ million', gov_proposta: 'Government that sent the proposal',
@@ -80,7 +84,8 @@
       placar: 'Current status of the opposed measures', placar_sub: '{0} measures', normas_lista: 'List of opposed measures', kappa_ver: 'See the agreement for each variable', ementa: 'Official summary (in Portuguese)', normas_lista_sub: 'Choose a status to filter.', desfecho: 'Status', citada: 'Editions citing it', abrir_norma: 'Open the measure', nova_aba: 'opens in a new tab',
       buscar: 'Search the text (in Portuguese)', buscar_ex: 'E.g. demarcação', limpar: 'Clear filters', achados: '{0} of {1} passages', nada: 'No passages match these filters. Try another word or clear the filters.', anterior: 'Previous', proxima: 'Next', pagina: 'Page {0} of {1}', ver_edicao: 'View the edition', ver_doc: 'Original document', t_princ: 'main theme',
       kappa_leg: 'Agreement between the classification and the researcher', banco: 'Database', variavel: 'Variable', casos: 'Cases', kappa: 'Kappa', ic: '95% interval', a: 'to',
-      sem_antes: 'No source for the {0} to {1} editions.', sem_grafico: 'The chart did not load. The same data are in the table.', carregando: 'Loading the chart.', sem_numero: 'no number',
+      sem_antes: 'No source for the {0} to {1} editions.', sem_grafico: 'The chart did not load. The same data are in the table.', carregando: 'Loading the chart.', sem_numero: 'no number', bx_edicoes: 'Editions', bx_trechos: 'Passages from the documents', bx_atividades: 'Camp program', bx_encontros: 'Meetings with the executive', bx_congresso: 'Congress activities', bx_normas: 'Opposed measures', bx_linhas: '{0} rows',
+      arraste: 'Drag the table sideways to see every column.',
       eq_orient: 'Advisor', eq_orient_af: 'Department of Social Sciences, Federal University of Viçosa (UFV)', eq_bols: 'Research fellow (PIBIC)', eq_bols_af: 'Undergraduate, Federal University of Viçosa (UFV)', lattes: 'Lattes CV',
       
     }
@@ -158,10 +163,10 @@
         var d = den(l, j), p = d ? v / d : 0;
         if (!v) return '<td class="zero">0</td>';
         var dica = esc(esc(l.t) + ' · ' + esc(c.t) + '<br>' + num(v) + ' / ' + num(d) + ' (' + pct(v, d) + ')');
-        return '<td style="background:' + mistura('#FFFFFF', '#E0654F', 0.08 + 0.92 * p / max) + '" data-dica="' + dica + '">' + (o.emPct ? pct(v, d) : num(v)) + '</td>';
+        return '<td style="background:' + mistura('#FFFFFF', '#7D9DCB', 0.08 + 0.92 * p / max) + '" data-dica="' + dica + '">' + (o.emPct ? pct(v, d) : num(v)) + '</td>';
       }).join('') + '</tr>';
     });
-    return h + '</tbody></table></div>';
+    return '<p class="arraste">' + u('arraste') + '</p>' + h + '</tbody></table></div>';
   }
 
   function pills(alvo, opcoes, atual, aoEscolher) {
@@ -208,7 +213,7 @@
       var ctx = ch.ctx; ctx.save();
       ctx.fillStyle = CINZA; ctx.font = '11px "IBM Plex Sans", sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'bottom';
       ch.data.datasets.forEach(function (d, k) {
-        ch.getDatasetMeta(k).data.forEach(function (b, i) { if (d.data[i] === 0) ctx.fillText('0', b.x, b.base - 2); });
+        ch.getDatasetMeta(k).data.forEach(function (b, i) { if (d.data[i] === 0 && ch.chartArea.width / d.data.length > 16) ctx.fillText('0', b.x, b.base - 2); });
       });
       ctx.restore();
     }
@@ -230,6 +235,7 @@
   }
 
   var FONTE = { family: '"IBM Plex Sans", system-ui, sans-serif', size: 12 };
+  var estreita = window.matchMedia ? matchMedia('(max-width: 620px)') : { matches: false };
   var semMov = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   function dicaChart(cb) {
     return { backgroundColor: TINTA, titleColor: '#E4EAF1', bodyColor: '#E4EAF1', titleFont: FONTE, bodyFont: FONTE, padding: 10, cornerRadius: 8, boxPadding: 5, callbacks: cb || {} };
@@ -240,7 +246,7 @@
     var n = o.anos.length, k = o.series.length;
     var titulo = o.titulo + (o.series.length > 1 ? ': ' + o.series.map(function (s) { return s.nome; }).join(', ') : '');
     grafico({
-      id: o.id, titulo: titulo, tabela: o.tabela, obs: o.obs, altura: o.altura || 280, larguraMin: n > 12 ? n * (k > 1 ? 28 : 19) : 0,
+      id: o.id, titulo: titulo, tabela: o.tabela, obs: o.obs, altura: o.altura || 280, larguraMin: n > 12 && !estreita.matches ? n * (k > 1 ? 28 : 19) : 0,
       legenda: k > 1 ? o.series.map(function (s) { return { t: s.nome, cor: s.cor }; }) : null,
       config: {
         type: 'bar', plugins: [ausencia],
@@ -252,7 +258,7 @@
             tooltip: dicaChart({ label: function (i) { return ' ' + i.dataset.label + ': ' + num(i.raw, o.pct ? 0 : undefined) + (o.pct ? '%' : '') + (o.extra ? o.extra(i.dataIndex) : ''); } })
           },
           scales: {
-            x: { grid: { display: false }, border: { color: '#B5C1CE' }, ticks: { color: CINZA, font: FONTE, autoSkip: false, maxRotation: n > 12 ? 90 : 0, minRotation: n > 12 ? 60 : 0 } },
+            x: { grid: { display: false }, border: { color: '#B5C1CE' }, ticks: { color: CINZA, font: FONTE, autoSkip: n > 12 && estreita.matches, autoSkipPadding: 10, maxRotation: n > 12 && !estreita.matches ? 90 : 0, minRotation: n > 12 && !estreita.matches ? 60 : 0 } },
             y: { beginAtZero: true, suggestedMax: o.max || 4, max: o.max, border: { display: false }, grid: { color: LINHA }, title: { display: !!o.eixo, text: o.eixo, color: CINZA, font: FONTE }, ticks: { color: CINZA, font: FONTE, precision: 0, maxTicksLimit: 6, callback: function (v) { return num(v) + (o.pct ? '%' : ''); } } }
           }
         }
@@ -379,7 +385,7 @@
   function temas() {
     var ids = ordenar(chaves('tema').filter(function (t) { return totTema[t]; }), totTema), n = soma(totTema);
     el('temas-total-sub').textContent = u('n_total', num(n));
-    barras('temas-barras', ids.map(function (t) { return { t: S.rotulo('tema', t), v: totTema[t], cor: t === 'sem_tema' ? NEUTRA : ATLC }; }), n);
+    barras('temas-barras', ids.map(function (t) { return { t: S.rotulo('tema', t), v: totTema[t], cor: t === 'sem_tema' ? NEUTRA : UNICA }; }), n);
     if (!estado.tema) estado.tema = ids[0];
     el('tema-sel').innerHTML = ids.map(function (t) { return '<option value="' + esc(t) + '"' + (t === estado.tema ? ' selected' : '') + '>' + esc(S.rotulo('tema', t)) + '</option>'; }).join('');
     umTema();
@@ -396,7 +402,7 @@
     comDoc.forEach(function (e) { Object.keys(e.tema).forEach(function (k) { max = Math.max(max, 100 * e.tema[k] / e.n_trechos); }); });
     colunas({
       id: 'g-tema', titulo: u('temas_ed') + ': ' + S.rotulo('tema', t), anos: E.map(function (e) { return e.ano; }), pct: true, max: Math.min(100, teto(max)), altura: 320,
-      series: [{ nome: S.rotulo('tema', t), cor: ATLC, v: E.map(function (e) { return e.tema ? 100 * (e.tema[t] || 0) / e.n_trechos : null; }) }],
+      series: [{ nome: S.rotulo('tema', t), cor: UNICA, v: E.map(function (e) { return e.tema ? 100 * (e.tema[t] || 0) / e.n_trechos : null; }) }],
       marcas: E.map(function (e) { return e.tema ? null : 'sem_fonte'; }),
       extra: function (i) { var e = E[i]; return e.tema ? ' (' + num(e.tema[t] || 0) + ' / ' + num(e.n_trechos) + ')' : ''; },
       tabela: S.tabela({
@@ -423,13 +429,13 @@
     var g = govs().filter(function (x) { return x.id === estado.gov; })[0], v = g ? g.destinatario : totDest, n = g ? g.n_trechos : soma(totDest);
     var ids = ordenar(chaves('destinatario').filter(function (d) { return totDest[d]; }), totDest);
     el('dest-sub').textContent = g ? u(g.n_documentos === 1 ? 'n_gov1' : 'n_gov', S.rotulo('governo', g.id), num(g.n_trechos), num(g.n_documentos)) : u('n_total', num(n));
-    barras('dest-barras', ids.map(function (d) { return { t: S.rotulo('destinatario', d), v: v[d] || 0, cor: RESTO[d] ? NEUTRA : ATLC }; }), n);
+    barras('dest-barras', ids.map(function (d) { return { t: S.rotulo('destinatario', d), v: v[d] || 0, cor: RESTO[d] ? NEUTRA : UNICA }; }), n);
   }
 
   function etapas() {
     var et = chaves('etapa').filter(function (k) { return totEtapa[k]; }), n = soma(totEtapa), X = A.destinatario_x_etapa;
     el('etapas-sub').textContent = u('n_total', num(n));
-    barras('etapas-barras', et.map(function (k) { return { t: S.rotulo('etapa', k), v: totEtapa[k], cor: RESTO[k] ? NEUTRA : ATLC }; }), n);
+    barras('etapas-barras', et.map(function (k) { return { t: S.rotulo('etapa', k), v: totEtapa[k], cor: RESTO[k] ? NEUTRA : UNICA }; }), n);
     el('etapas-mat').innerHTML = calor({
       legenda: u('etapas_mat'), canto: u('destinatario'), porLinha: true, colunas: et.map(function (k) { return { t: S.rotulo('etapa', k) }; }),
       linhas: ordenar(chaves('destinatario').filter(function (d) { return X[d]; }), totDest).map(function (d) { return { t: S.rotulo('destinatario', d), n: soma(X[d]), vals: et.map(function (k) { return X[d][k]; }) }; })
@@ -439,7 +445,7 @@
 
   function tom() {
     var ids = chaves('tom'), G = govs(), k = -1;
-    var cores = ids.map(function (t) { return RESTO[t] ? '#AEB8C3' : PAL[++k]; });
+    var cores = ids.map(function (t) { return RESTO[t] ? '#AEB8C3' : TONS[++k]; });
     var nomes = G.map(function (g) { return [S.rotulo('governo', g.id), num(g.n_documentos) + ' ' + u('doc') + ', n = ' + num(g.n_trechos)]; });
     grafico({
       id: 'g-tom', titulo: u('tom_gov'), altura: G.length * 50 + 40, legenda: ids.map(function (t, i) { return { t: S.rotulo('tom', t), cor: cores[i] }; }),
@@ -482,7 +488,7 @@
     document.querySelectorAll('.prog-sub').forEach(function (x) { x.textContent = (estado.prog || P[0].ano + '–' + P[P.length - 1].ano) + ': ' + u('n_ativ', num(n)); });
     [['tipo_evento', 'prog-tipo'], ['finalidade', 'prog-fin']].forEach(function (d) {
       var tot = somar(todos, d[0]), v = somar(sel, d[0]);
-      barras(d[1], ordenar(chaves(d[0]).filter(function (k) { return tot[k]; }), tot).map(function (k) { return { t: S.rotulo(d[0], k), v: v[k] || 0, cor: RESTO[k] ? NEUTRA : '#17694E' }; }), n);
+      barras(d[1], ordenar(chaves(d[0]).filter(function (k) { return tot[k]; }), tot).map(function (k) { return { t: S.rotulo(d[0], k), v: v[k] || 0, cor: RESTO[k] ? NEUTRA : UNICA }; }), n);
     });
   }
 
@@ -492,7 +498,7 @@
     var r = A.executivo_razao, p = A.executivo_periodos.filter(function (x) { return x.id === r.periodo; })[0], q = periodo(r.periodo);
     function cartao(cls, t, v, d) { return '<div class="card ' + cls + '"><span class="clbl">' + esc(t) + '</span><span class="cnum">' + esc(v) + '</span><span class="cdet">' + esc(d) + '</span></div>'; }
     var det = u('ex_periodo', q[0], q[1]);
-    el('exec-cartoes').innerHTML = cartao('rev', u('ex_c_acamp'), num(p.acampamento), det) + cartao('', u('ex_c_fora'), num(p.fora_atl), det) + cartao('ass', u('ex_c_ctrl'), num(p.fora_controle), det) +
+    el('exec-cartoes').innerHTML = cartao('rev', u('ex_c_acamp'), num(p.acampamento), det) + cartao('atl', u('ex_c_fora'), num(p.fora_atl), det) + cartao('comum', u('ex_c_ctrl'), num(p.fora_controle), det) +
       cartao('', u('ex_c_razao'), u('vezes', num(r.valor, 1)), u('ex_razao', num(r.ic_inf, 1), num(r.ic_sup, 1), q.join('–')));
 
     var ini = E.findIndex(function (e) { return e.executivo; }), L = E.slice(ini);
@@ -556,7 +562,7 @@
     var M = A.mensagens;
     colunas({
       id: 'g-msg', titulo: u('msg_g'), anos: M.map(function (m) { return m.ano; }), altura: 280, max: teto(Math.max.apply(null, M.map(function (m) { return m.por_mil; }))),
-      series: [{ nome: u('por_mil'), cor: ATLC, v: M.map(function (m) { return m.por_mil; }) }],
+      series: [{ nome: u('por_mil'), cor: UNICA, v: M.map(function (m) { return m.por_mil; }) }],
       extra: function (i) { return ' (' + num(M[i].n_indigena) + ' / ' + num(M[i].n_paragrafos) + ')'; },
       tabela: S.tabela({
         legenda: u('msg_g'), colunas: [u('ano'), u('governo'), { t: u('par_ind'), num: true }, { t: u('par_tot'), num: true }, { t: u('por_mil'), num: true }],
@@ -591,7 +597,7 @@
         return '<tr><th scope="row">' + esc(nome) + '</th>' + cols.map(function (k) {
           var v = t[k];
           if (v === null) return '<td class="zero"><span aria-hidden="true">–</span><span class="so-leitor">' + u('nao_usada') + '</span></td>';
-          return v ? '<td style="background:' + mistura('#FFFFFF', '#E0654F', 0.08 + 0.92 * v / max) + '">' + (v < 0.05 ? '&lt; ' + num(0.1, 1) : num(v, 1)) + '%</td>' : '<td class="zero">0</td>';
+          return v ? '<td style="background:' + mistura('#FFFFFF', '#7D9DCB', 0.08 + 0.92 * v / max) + '">' + (v < 0.05 ? '&lt; ' + num(0.1, 1) : num(v, 1)) + '%</td>' : '<td class="zero">0</td>';
         }).join('') + '</tr>';
       }).join('') + '</tbody></table></div>';
   }
@@ -604,7 +610,7 @@
   function normas() {
     var pl = A.normas.placar, n = A.normas.total_combatidas;
     el('placar-sub').textContent = u('placar_sub', num(n));
-    barras('placar', ordemDesf().map(function (k) { return { t: S.rotulo('desfecho', k), v: pl[k], cor: '#6A2C66' }; }), n);
+    barras('placar', ordemDesf().map(function (k) { return { t: S.rotulo('desfecho', k), v: pl[k], cor: UNICA }; }), n);
     pills('normas-sel', [{ v: '', t: u('todas') + ' (' + num(A.normas.lista.length) + ')' }].concat(ordemDesf().map(function (k) { return { v: k, t: S.rotulo('desfecho', k) + ' (' + num(pl[k]) + ')' }; })), estado.desf, function (v) { estado.desf = v; listaNormas(); });
     listaNormas();
   }
@@ -616,6 +622,14 @@
         (l ? '<br><a href="' + l + '" target="_blank" rel="noopener" aria-label="' + esc(u('abrir_norma') + ': ' + txt(x.nome) + ' (' + u('nova_aba') + ')') + '">' + u('abrir_norma') + '</a>' : '') + '</div></li>';
     }).join('');
     el('normas-rol').scrollTop = 0;
+  }
+
+  /* tabelas em CSV, gravadas por scripts/site/gerar_dados.py */
+  function baixar() {
+    var R = window.ATL_REGISTROS || {}, n = function (k) { return num((R[k] || []).length); };
+    el('baixar-lista').innerHTML = [['edicoes', E.length], ['trechos', n('trechos')], ['atividades', n('atividades')], ['encontros', n('encontros')], ['congresso', n('congresso')], ['normas', A.normas.lista.length]].map(function (d) {
+      return '<li><a href="dados/csv/' + d[0] + '.csv" download="atl_' + d[0] + '.csv">' + u('bx_' + d[0]) + '<small>CSV, ' + u('bx_linhas', d[1]) + '</small></a></li>';
+    }).join('');
   }
 
   function validacao() {
@@ -699,7 +713,8 @@
   } else {
     ligarTrechos();
     /* cada seção é registrada à parte: um problema em uma não impede as outras */
-    [geral, grade, temas, destinatarios, etapas, tom, programacao, executivo, congresso, mensagens, orcamento, comparacao, normas, validacao, filtrosTrechos].forEach(S.aoTrocarIdioma);
+    [geral, grade, temas, destinatarios, etapas, tom, programacao, executivo, congresso, mensagens, orcamento, comparacao, normas, validacao, baixar, filtrosTrechos].forEach(S.aoTrocarIdioma);
+    if (estreita.addEventListener) estreita.addEventListener('change', function () { if (window.aoChart) window.aoChart(); });
     window.aoChart = function () { [umTema, tom, executivo, congresso, mensagens, orcamento].forEach(function (f) { f(); }); };
     if (window.chartEstado === 'espera') setTimeout(function () { if (window.chartEstado === 'espera') { window.chartEstado = 'falha'; window.aoChart(); } }, 8000);
   }
