@@ -51,7 +51,7 @@
       semana_def: 'A semana do ATL começa três dias antes da edição e termina três dias depois. Por isso há registros fora das datas da ficha.',
       semana_metod: 'Ver a metodologia', original: '',
       volta: 'Voltar à visão geral', hlbl: 'Dados por edição', menu: 'Menu principal',
-      m_sobre: 'Sobre', m_geral: 'Visão geral', m_pede: 'O que o ATL pede', m_contexto: 'Contexto', m_trechos: 'Trechos', m_metod: 'Metodologia', m_equipe: 'Equipe'
+      m_sobre: 'Sobre', m_geral: 'Visão geral', m_pede: 'O que o ATL pede', m_contexto: 'Contexto', m_trechos: 'Trechos', m_encontros: 'Encontros', m_metod: 'Metodologia', m_equipe: 'Equipe'
     },
     en: {
       titulo: 'Free Land Camp (ATL) {ano}', sel_ano: 'Edition',
@@ -94,7 +94,7 @@
       semana_def: 'The ATL week starts three days before the edition and ends three days after it. This is why some records fall outside the dates in the summary.',
       semana_metod: 'See the methodology', original: 'Document texts, activity titles and agency names are kept in the original Portuguese.',
       volta: 'Back to the overview', hlbl: 'Data by edition', menu: 'Main menu',
-      m_sobre: 'About', m_geral: 'Overview', m_pede: 'What the ATL asks', m_contexto: 'Context', m_trechos: 'Passages', m_metod: 'Methodology', m_equipe: 'Team',
+      m_sobre: 'About', m_geral: 'Overview', m_pede: 'What the ATL asks', m_contexto: 'Context', m_trechos: 'Passages', m_encontros: 'Meetings', m_metod: 'Methodology', m_equipe: 'Team',
       'documento final': 'final document', 'carta aberta': 'open letter', carta: 'letter', 'carta/nota': 'letter/statement', manifesto: 'manifesto', 'declaração': 'declaration',
       'Câmara': 'Chamber of Deputies', Senado: 'Senate', 'Congresso Nacional': 'National Congress (joint session)'
     }

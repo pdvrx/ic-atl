@@ -79,6 +79,9 @@ normas_nota: `A situação é a apurada em dezembro de 2026, não a do ano em qu
 trechos_t: `Leia os trechos`,
 trechos_sub: `Todos os trechos classificados dos documentos do ATL. Busque uma palavra ou filtre por ano, tema, destinatário, etapa e tom.`,
 trechos_nota: `Os trechos estão como nos documentos; as etiquetas são da pesquisa. Leia o documento completo antes de citar: um trecho fora do contexto pode enganar.`,
+encontros_t: `Leia os encontros`,
+encontros_sub: `Todos os encontros de órgãos federais com o movimento indígena contados na seção Executivo, um a um. Busque uma palavra ou filtre por edição, semana, local, quem foi recebido, órgão e tema.`,
+encontros_nota: `O assunto está como a autoridade o escreveu na agenda, com erros de digitação e textos que já vêm cortados da fonte. <strong>Os nomes de pessoas foram retirados</strong> e aparecem como “[nome omitido]”. A linha “Pauta” só aparece quando acrescenta informação. As etiquetas são da pesquisa, e a maioria dos registros não diz o assunto. Um evento com várias autoridades pode aparecer mais de uma vez, se cada uma o registrou com outro texto ou em outro horário. A semana comum fica quatro semanas antes do ATL (cinco em 2024). As agendas são preenchidas pelas próprias autoridades, e um encontro não registrado não aparece aqui.`,
 
 metod_t: `Notas metodológicas`,
 metod_sub: `De onde vêm os dados, como foram classificados e o que os números não permitem dizer.`,
@@ -96,7 +99,7 @@ metod_fontes: `<table class="tb"><thead><tr><th>O que</th><th>Fonte</th><th>Per�
 metod_ia_t: `Classificação e uso de inteligência artificial`,
 metod_ia: `<p>O modelo Claude, da Anthropic, classificou parte dos dados seguindo livros de códigos. Para medir a qualidade, o pesquisador codificou amostras às cegas, sem ver a resposta do modelo; nelas, vale o código dele. Os trechos dos documentos de 2026 não tiveram conferência humana específica.</p>
 <ul>
-<li><strong>Documentos e agendas:</strong> Claude Sonnet 5.5; quem é recebido, Sonnet 5.6; local do encontro, regra de texto.</li>
+<li><strong>Documentos e agendas:</strong> Claude Sonnet 5.5; quem é recebido, Sonnet 5.6; local do encontro, regra de texto. Os nomes de pessoas foram retirados dos assuntos em uma leitura feita por inteligência artificial, com conferência automática.</li>
 <li><strong>Mensagens e orçamento:</strong> Claude Sonnet 5.5; no orçamento, regras fixas para pessoal e funcionamento.</li>
 <li><strong>Congresso:</strong> 151 das 282 atividades pelo pesquisador e 131 por inteligência artificial, com revisão dele nos casos de dúvida.</li>
 <li><strong>Programação:</strong> regras de texto com correção manual; tendas regionais, só pelo pesquisador.</li>
@@ -218,6 +221,9 @@ normas_nota: `The status is the one found in December 2026, not in the year the 
 trechos_t: `Read the passages`,
 trechos_sub: `All the classified passages from ATL documents. Search for a word or filter by year, theme, addressee, stage and tone.`,
 trechos_nota: `Passages are in Portuguese, as in the documents; the labels were added by the research. Read the full document before quoting: a passage out of context can mislead.`,
+encontros_t: `Read the meetings`,
+encontros_sub: `Every meeting between federal agencies and the Indigenous movement counted in the Executive section, one by one. Search for a word or filter by edition, week, place, who was received, agency and theme.`,
+encontros_nota: `The subject is in Portuguese, as the officials wrote it in their calendars, including typos and text cut off in the source. <strong>Names of people were removed</strong> and appear as “[nome omitido]”. The “Agenda” line appears only when it adds information. The labels were added by the research, and most records do not state the subject. An event attended by several officials can appear more than once, if each recorded it with different wording or at a different time. The ordinary week is four weeks before the ATL (five in 2024). Calendars are filled in by the officials themselves, and a meeting that was not recorded does not appear here.`,
 
 metod_t: `Methodological notes`,
 metod_sub: `Where the data come from, how they were classified and what the numbers cannot tell us.`,
@@ -235,7 +241,7 @@ metod_fontes: `<table class="tb"><thead><tr><th>What</th><th>Source</th><th>Peri
 metod_ia_t: `Classification and use of artificial intelligence`,
 metod_ia: `<p>The model Claude, made by Anthropic, classified part of the data following codebooks. To measure quality, the researcher coded samples blind, without seeing the model’s answer; in those samples, the researcher’s code prevails. The passages from the 2026 documents had no specific human check.</p>
 <ul>
-<li><strong>Documents and calendars:</strong> Claude Sonnet 5.5; who is received, Sonnet 5.6; place of the meeting, text rule.</li>
+<li><strong>Documents and calendars:</strong> Claude Sonnet 5.5; who is received, Sonnet 5.6; place of the meeting, text rule. Names of people were removed from the subjects in a reading done by artificial intelligence, with an automatic check.</li>
 <li><strong>Messages and budget:</strong> Claude Sonnet 5.5; in the budget, fixed rules for staff and running costs.</li>
 <li><strong>Congress:</strong> 151 of the 282 activities by the researcher and 131 by artificial intelligence, with the researcher reviewing the doubtful cases.</li>
 <li><strong>Program:</strong> text rules with manual correction; regional tents, by the researcher alone.</li>

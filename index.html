@@ -50,6 +50,7 @@
 .controles{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:14px;}
 .controles .campo{flex:1 1 220px;max-width:420px;}
 .filtros{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;}
+.filtros.tres{grid-template-columns:repeat(3,minmax(0,1fr));}
 .filtros .busca{grid-column:1/-1;}
 .barra-res{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin:18px 0 6px;font-size:14px;color:var(--cinza);}
 .trechos,.normas{list-style:none;}
@@ -58,6 +59,10 @@
 .t-txt{font-size:15.5px;line-height:1.65;max-width:78ch;white-space:pre-line;}
 .t-txt mark{background:#FAD98A;color:inherit;padding:0 1px;}
 .t-etq{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;}
+.t-pauta{font-size:14.5px;line-height:1.6;color:#3F4C5D;max-width:82ch;margin-top:4px;overflow-wrap:anywhere;}
+.t-pauta mark{background:#FAD98A;color:inherit;padding:0 1px;}
+.etq .ponto{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;}
+.ir{margin:16px 0 0;}
 .etq.princ{background:var(--terra);border-color:var(--terra);color:#fff;}
 .pag{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:18px;font-size:14px;flex-wrap:wrap;}
 .normas li{padding:14px 0;border-top:1px solid var(--linha);display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:6px 24px;}
@@ -78,7 +83,7 @@
 .pnome{font-weight:600;font-size:16px;line-height:1.35;}
 .pcargo,.pafil{font-size:14px;color:var(--cinza);}
 .pessoa a{display:inline-block;margin-top:8px;font-size:14px;font-weight:500;}
-@media(max-width:900px){.filtros{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:900px){.filtros,.filtros.tres{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media(max-width:620px){
   .achados{grid-template-columns:minmax(0,1fr);}
   .grade{grid-template-columns:1fr 1fr;}
@@ -126,6 +131,7 @@
       </div>
     </div>
     <a href="#trechos" data-ui="m_trechos">Trechos</a>
+    <a href="#encontros" data-ui="m_encontros">Encontros</a>
     <a href="#metod" data-ui="m_metod">Metodologia</a>
     <a href="#equipe" data-ui="m_equipe">Equipe</a>
     <button type="button" id="langbtn" class="langbtn">
@@ -245,7 +251,7 @@
     <div class="blk"><h3 class="btit" data-ui="ex_fora"></h3><p class="bsub" data-ui="ex_fora_sub"></p><div id="g-fora"></div></div>
   </div>
   <div class="nota" data-i18n="executivo_nota" style="margin:0 0 28px"></div>
-  <div class="blk"><h3 class="btit" data-i18n="executivo_quem_t"></h3><p class="bsub" data-i18n="executivo_quem_sub"></p><div id="g-quem"></div><p class="bsub" style="margin:12px 0 0" data-ui="ex_quem_obs"></p></div>
+  <div class="blk"><h3 class="btit" data-i18n="executivo_quem_t"></h3><p class="bsub" data-i18n="executivo_quem_sub"></p><div id="g-quem"></div><p class="bsub" style="margin:12px 0 0" data-ui="ex_quem_obs"></p><p class="ir"><a class="botao" href="#encontros" data-ui="ex_ler"></a></p></div>
 </section>
 
 <section class="sec" id="congresso">
@@ -312,6 +318,27 @@
     <ul class="trechos" id="t-lista"></ul>
     <div class="pag" id="t-pag"></div>
     <div class="nota" data-i18n="trechos_nota"></div>
+  </div>
+</section>
+
+<section class="sec" id="encontros">
+  <h2 class="stit" data-i18n="encontros_t"></h2>
+  <p class="ssub" data-i18n="encontros_sub"></p>
+  <hr class="div">
+  <div class="blk">
+    <form class="filtros tres" id="e-filtros" role="search">
+      <label class="campo busca"><span data-ui="e_buscar"></span><input class="entrada" type="search" id="e-q" autocomplete="off"></label>
+      <label class="campo"><span data-ui="edicao"></span><select class="selec" id="e-ano"></select></label>
+      <label class="campo"><span data-ui="e_semana"></span><select class="selec" id="e-semana"></select></label>
+      <label class="campo"><span data-ui="local"></span><select class="selec" id="e-local"></select></label>
+      <label class="campo"><span data-ui="q_registro"></span><select class="selec" id="e-quem"></select></label>
+      <label class="campo"><span data-ui="e_orgao"></span><select class="selec" id="e-orgao"></select></label>
+      <label class="campo"><span data-ui="tema"></span><select class="selec" id="e-tema"></select></label>
+    </form>
+    <div class="barra-res"><span id="e-conta" role="status"></span><button type="button" class="botao" id="e-limpar" data-ui="limpar"></button></div>
+    <ul class="trechos" id="e-lista"></ul>
+    <div class="pag" id="e-pag"></div>
+    <div class="nota" data-i18n="encontros_nota"></div>
   </div>
 </section>
 

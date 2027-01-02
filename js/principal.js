@@ -18,7 +18,7 @@
     pt: {
       m_sobre: 'Sobre', m_geral: 'Visão geral', m_pede: 'O que o ATL pede', m_temas: 'Temas', m_dest: 'Destinatários', m_etapas: 'Etapas', m_tom: 'Tom',
       m_prog: 'Programação', m_exec: 'Executivo', m_cong: 'Congresso', m_ctx: 'Contexto', m_mensagens: 'Agenda', m_orcamento: 'Orçamento', m_normas: 'Normas',
-      m_trechos: 'Trechos', m_metod: 'Metodologia', m_equipe: 'Equipe', marca: 'ATL e o Estado', nav: 'Seções do site',
+      m_trechos: 'Trechos', m_encontros: 'Encontros', m_metod: 'Metodologia', m_equipe: 'Equipe', marca: 'ATL e o Estado', nav: 'Seções do site',
       atualizado: 'Dados preliminares, atualizados em {0}', erro: 'Os dados não carregaram. Confira se a pasta "dados" está ao lado desta página.',
       edicoes: 'Edições', documentos: 'Documentos', trechos: 'Trechos classificados', atividades: 'Atividades de programação', eventos: 'Atividades do Congresso', par_mensagens: 'Parágrafos das Mensagens', normas: 'Normas acompanhadas',
       d_edicoes: 'de {0} a {1}', d_documentos: 'documentos finais, cartas, declarações e manifestos', d_trechos: 'parágrafos ou itens de lista', d_atividades: 'edições de {0}', d_eventos: 'semana do ATL e semana comum', d_par_mensagens: 'sobre povos indígenas, de {0} a {1}', d_normas: '{0} delas combatidas pelo ATL',
@@ -46,6 +46,7 @@
       comp: 'Temas no ATL, na Mensagem e no orçamento', comp_sub: 'Parte de cada tema no total: {0} trechos do ATL (2004 a 2025), {1} parágrafos das Mensagens e R$ {2} bilhões propostos (2005 a 2026).', comp_atl: 'ATL', comp_mensagem: 'Mensagem', comp_orcamento: 'Orçamento proposto', nao_usada: 'categoria não usada no ATL', 
       placar: 'Situação atual das normas combatidas', placar_sub: '{0} normas', normas_lista: 'Lista das normas combatidas', kappa_ver: 'Ver a concordância em cada variável', ementa: 'Ementa oficial', normas_lista_sub: 'Escolha uma situação para filtrar.', desfecho: 'Situação', citada: 'Edições que a citam', abrir_norma: 'Abrir a norma', nova_aba: 'abre em nova aba',
       buscar: 'Buscar no texto', buscar_ex: 'Ex.: demarcação', limpar: 'Limpar filtros', achados: '{0} de {1} trechos', nada: 'Nenhum trecho com esses filtros. Tente outra palavra ou limpe os filtros.', anterior: 'Anterior', proxima: 'Próxima', pagina: 'Página {0} de {1}', ver_edicao: 'Ver a edição', ver_doc: 'Documento original', t_princ: 'tema principal',
+      e_buscar: 'Buscar no assunto, na pauta e no órgão', e_buscar_ex: 'Ex.: saúde, Xavante, Funai', e_semana: 'Semana', e_orgao: 'Órgão', e_fora: 'Fora do acampamento', e_pauta: 'Pauta', e_sem_tema: 'O registro não diz o assunto', e_achados: '{0} de {1} encontros', e_nada: 'Nenhum encontro com esses filtros. Tente outra palavra ou limpe os filtros.', ex_ler: 'Ler os encontros um a um',
       kappa_leg: 'Concordância entre a classificação e o pesquisador', banco: 'Banco', variavel: 'Variável', casos: 'Casos', kappa: 'Kappa', ic: 'Intervalo de 95%', a: 'a',
       sem_antes: 'Sem fonte nas edições de {0} a {1}.', sem_grafico: 'O gráfico não carregou. Os mesmos dados estão na tabela.', carregando: 'Carregando o gráfico.', sem_numero: 'sem número', ac1_t: 'Terra é o tema que mais aparece nos documentos',
       ac1: 'É o tema principal de {0} dos {1} trechos. Lidera sozinha em {2} das {3} edições e divide a liderança em outras {4}.',
@@ -67,7 +68,7 @@
     en: {
       m_sobre: 'About', m_geral: 'Overview', m_pede: 'What the ATL asks', m_temas: 'Themes', m_dest: 'Addressees', m_etapas: 'Stages', m_tom: 'Tone',
       m_prog: 'Program', m_exec: 'Executive', m_cong: 'Congress', m_ctx: 'Context', m_mensagens: 'Agenda', m_orcamento: 'Budget', m_normas: 'Legal measures',
-      m_trechos: 'Passages', m_metod: 'Methodology', m_equipe: 'Team', marca: 'The ATL and the State', nav: 'Site sections',
+      m_trechos: 'Passages', m_encontros: 'Meetings', m_metod: 'Methodology', m_equipe: 'Team', marca: 'The ATL and the State', nav: 'Site sections',
       atualizado: 'Preliminary data, updated on {0}', erro: 'The data did not load. Check that the "dados" folder is next to this page.',
       edicoes: 'Editions', documentos: 'Documents', trechos: 'Classified passages', atividades: 'Program activities', eventos: 'Congress activities', par_mensagens: 'Paragraphs in the Messages', normas: 'Legal measures tracked',
       d_edicoes: 'from {0} to {1}', d_documentos: 'final documents, letters, declarations and manifestos', d_trechos: 'paragraphs or list items', d_atividades: '{0} editions', d_eventos: 'ATL week and ordinary week', d_par_mensagens: 'on Indigenous peoples, from {0} to {1}', d_normas: '{0} of them opposed by the ATL',
@@ -95,6 +96,7 @@
       comp: 'Themes in the ATL, the Message and the budget', comp_sub: 'Share of each theme in the total: {0} ATL passages (2004 to 2025), {1} paragraphs in the Messages and R$ {2} billion proposed (2005 to 2026).', comp_atl: 'ATL', comp_mensagem: 'Message', comp_orcamento: 'Proposed budget', nao_usada: 'category not used for the ATL',
       placar: 'Current status of the opposed measures', placar_sub: '{0} measures', normas_lista: 'List of opposed measures', kappa_ver: 'See the agreement for each variable', ementa: 'Official summary (in Portuguese)', normas_lista_sub: 'Choose a status to filter.', desfecho: 'Status', citada: 'Editions citing it', abrir_norma: 'Open the measure', nova_aba: 'opens in a new tab',
       buscar: 'Search the text (in Portuguese)', buscar_ex: 'E.g. demarcação', limpar: 'Clear filters', achados: '{0} of {1} passages', nada: 'No passages match these filters. Try another word or clear the filters.', anterior: 'Previous', proxima: 'Next', pagina: 'Page {0} of {1}', ver_edicao: 'View the edition', ver_doc: 'Original document', t_princ: 'main theme',
+      e_buscar: 'Search subject, agenda and agency (in Portuguese)', e_buscar_ex: 'E.g. saúde, Xavante, Funai', e_semana: 'Week', e_orgao: 'Agency', e_fora: 'Outside the camp', e_pauta: 'Agenda', e_sem_tema: 'The record does not state the subject', e_achados: '{0} of {1} meetings', e_nada: 'No meetings match these filters. Try another word or clear the filters.', ex_ler: 'Read the meetings one by one',
       kappa_leg: 'Agreement between the classification and the researcher', banco: 'Database', variavel: 'Variable', casos: 'Cases', kappa: 'Kappa', ic: '95% interval', a: 'to',
       sem_antes: 'No source for the {0} to {1} editions.', sem_grafico: 'The chart did not load. The same data are in the table.', carregando: 'Loading the chart.', sem_numero: 'no number', ac1_t: 'Land is the most frequent topic in the documents',
       ac1: 'It is the main topic of {0} of the {1} passages. It leads alone in {2} of the {3} editions and shares the lead in another {4}.',
@@ -294,7 +296,7 @@
 
   /* ── Seções ────────────────────────────────────────────────────────────── */
   var E = A ? A.edicoes : [];
-  var estado = { cor: 'tema', gov: '', prog: '', tema: '', desf: '', pag: 1 };
+  var estado = { cor: 'tema', gov: '', prog: '', tema: '', desf: '', pag: 1, pagEnc: 1 };
 
   function rotulosFixos() {
     document.title = S.t('site_titulo') || document.title;
@@ -728,22 +730,82 @@
         '<span class="etq princ" title="' + u('t_princ') + '">' + esc(S.rotulo('tema', d.tema)) + '</span>' + outros.map(function (x) { return '<span class="etq">' + esc(S.rotulo('tema', x)) + '</span>'; }).join('') +
         [['destinatario', d.destinatario], ['etapa', d.etapa], ['tom', d.tom]].map(function (x) { return '<span class="etq" style="background:#fff">' + u(x[0]) + ': ' + esc(S.rotulo(x[0], x[1])) + '</span>'; }).join('') + '</p></li>';
     }).join('') : '<li class="trecho">' + u('nada') + '</li>';
-    el('t-pag').innerHTML = pags > 1 ? '<button type="button" class="botao" data-p="-1"' + (estado.pag === 1 ? ' disabled' : '') + '>' + u('anterior') + '</button><span>' + u('pagina', num(estado.pag), num(pags)) + '</span><button type="button" class="botao" data-p="1"' + (estado.pag === pags ? ' disabled' : '') + '>' + u('proxima') + '</button>' : '';
+    paginar('t-pag', estado.pag, pags);
   }
-  function ligarTrechos() {
-    var relogio;
-    el('filtros').addEventListener('submit', function (e) { e.preventDefault(); });
-    el('filtros').addEventListener('change', function (e) { if (e.target.tagName === 'SELECT') { estado.pag = 1; listar(); } });
-    el('f-q').addEventListener('input', function () { clearTimeout(relogio); relogio = setTimeout(function () { estado.pag = 1; listar(); }, 150); });
-    el('t-limpar').addEventListener('click', function () { el('filtros').reset(); estado.pag = 1; listar(); el('f-q').focus(); });
-    el('t-pag').addEventListener('click', function (e) {
+  function paginar(id, pag, pags) {
+    el(id).innerHTML = pags > 1 ? '<button type="button" class="botao" data-p="-1"' + (pag === 1 ? ' disabled' : '') + '>' + u('anterior') + '</button><span>' + u('pagina', num(pag), num(pags)) + '</span><button type="button" class="botao" data-p="1"' + (pag === pags ? ' disabled' : '') + '>' + u('proxima') + '</button>' : '';
+  }
+  /* liga busca, filtros, limpar e páginas de um explorador; "pag" é o nome da página atual em "estado" */
+  function ligarExplorador(d) {
+    var relogio, form = el(d.form), q = el(d.q), pg = el(d.pagina);
+    function voltar() { estado[d.pag] = 1; d.listar(); }
+    form.addEventListener('submit', function (e) { e.preventDefault(); });
+    form.addEventListener('change', function (e) { if (e.target.tagName === 'SELECT') voltar(); });
+    q.addEventListener('input', function () { clearTimeout(relogio); relogio = setTimeout(voltar, 150); });
+    el(d.limpar).addEventListener('click', function () { form.reset(); voltar(); q.focus(); });
+    pg.addEventListener('click', function (e) {
       var b = e.target.closest('[data-p]'); if (!b) return;
-      estado.pag += +b.getAttribute('data-p'); listar();
-      el('t-conta').scrollIntoView({ block: 'center', behavior: semMov ? 'auto' : 'smooth' });
-      var alvo = el('t-pag').querySelector('[data-p="' + b.getAttribute('data-p') + '"]:not(:disabled)') || el('t-pag').querySelector('button:not(:disabled)');
+      estado[d.pag] += +b.getAttribute('data-p'); d.listar();
+      el(d.conta).scrollIntoView({ block: 'center', behavior: semMov ? 'auto' : 'smooth' });
+      var alvo = pg.querySelector('[data-p="' + b.getAttribute('data-p') + '"]:not(:disabled)') || pg.querySelector('button:not(:disabled)');
       if (alvo) alvo.focus({ preventScroll: true });
     });
-    el('tema-sel').addEventListener('change', function () { estado.tema = this.value; umTema(); });
+  }
+
+  /* ── Explorador de encontros ───────────────────────────────────────────── */
+  function campoTexto(s) { s = String(s || '').normalize('NFC'); return { texto: s, busca: S.dobrar(s) }; }
+  var EN = (R.encontros || []).map(function (d) {
+    return { d: d, assunto: campoTexto(d.assunto), pauta: campoTexto(d.pauta), orgao: campoTexto(d.orgao), orgaos: String(d.orgao || '').split('; ') };
+  });
+  var CAMPOS_E = ['ano', 'semana', 'local', 'quem', 'orgao', 'tema'];
+  function rotTema(k) { return S.rotulo((A.rotulos.tema || {})[k] ? 'tema' : 'tema_executivo', k); }
+  function rotEnc(c, k) {
+    if (c === 'semana') return u(k === 'atl' ? 's_atl' : 's_ctrl');
+    if (c === 'local') return u(k === 'acampamento' ? 's_acamp' : 'e_fora');
+    if (c === 'quem') return u(k);
+    if (c === 'tema') return k === '-' ? u('e_sem_tema') : rotTema(k);
+    return k;
+  }
+  function valoresEnc(t, c) {
+    var d = t.d;
+    return c === 'orgao' ? t.orgaos : c === 'quem' ? d.quem : c === 'tema' ? (d.tema ? d.temas : ['-']) : [String(d[c])];
+  }
+
+  function filtrosEncontros() {
+    var ordem = { semana: ['atl', 'controle'], local: ['acampamento', 'fora'], quem: ['org', 'povo', 'nao_diz'], tema: chaves('tema').concat(chaves('tema_executivo'), '-') };
+    CAMPOS_E.forEach(function (c) {
+      var usados = {}, s = el('e-' + c), v = s.value;
+      EN.forEach(function (t) { valoresEnc(t, c).forEach(function (k) { usados[k] = 1; }); });
+      var ids = ordem[c] ? ordem[c].filter(function (k) { return usados[k]; }) : Object.keys(usados).sort(function (a, b) { return a.localeCompare(b, 'pt'); });
+      s.innerHTML = '<option value="">' + u(c === 'ano' || c === 'semana' ? 'todas' : 'todos') + '</option>' + ids.map(function (k) { return '<option value="' + esc(k) + '">' + esc(rotEnc(c, k)) + '</option>'; }).join('');
+      s.value = v;
+    });
+    el('e-q').placeholder = u('e_buscar_ex');
+    listarEncontros();
+  }
+  function listarEncontros() {
+    var q = S.dobrar(el('e-q').value.trim()), f = {};
+    CAMPOS_E.forEach(function (c) { f[c] = el('e-' + c).value; });
+    var res = EN.filter(function (t) {
+      return CAMPOS_E.every(function (c) { return !f[c] || valoresEnc(t, c).indexOf(f[c]) >= 0; }) &&
+        (!q || [t.assunto, t.pauta, t.orgao].some(function (x) { return x.busca.indexOf(q) >= 0; }));
+    });
+    var pags = Math.max(1, Math.ceil(res.length / POR_PAG));
+    estado.pagEnc = Math.min(Math.max(1, estado.pagEnc), pags);
+    el('e-conta').textContent = u('e_achados', num(res.length), num(EN.length));
+    el('e-limpar').disabled = !q && CAMPOS_E.every(function (c) { return !f[c]; });
+    function ponto(cor) { return '<span class="ponto" style="background:' + cor + '"></span>'; }
+    el('e-lista').innerHTML = res.length ? res.slice((estado.pagEnc - 1) * POR_PAG, estado.pagEnc * POR_PAG).map(function (t) {
+      var d = t.d, outros = d.temas.filter(function (k) { return k !== d.tema; });
+      return '<li class="trecho"><p class="t-cab"><a href="' + linkEd(d.ano) + '" aria-label="' + esc(u('ver_edicao') + ' ' + d.ano) + '">' + esc(d.ano) + '</a> · ' + esc(S.data(d.data)) + ' · <span lang="pt-BR">' + realce(t.orgao, q) + '</span></p>' +
+        '<p class="t-txt" lang="pt-BR">' + realce(t.assunto, q) + '</p>' + (d.pauta ? '<p class="t-pauta">' + u('e_pauta') + ': <span lang="pt-BR">' + realce(t.pauta, q) + '</span></p>' : '') + '<p class="t-etq">' +
+        (d.tema ? '<span class="etq princ" title="' + u('t_princ') + '">' + esc(rotTema(d.tema)) + '</span>' : '<span class="etq">' + u('e_sem_tema') + '</span>') +
+        outros.map(function (k) { return '<span class="etq">' + esc(rotTema(k)) + '</span>'; }).join('') +
+        '<span class="etq" style="background:#fff">' + ponto(d.semana === 'atl' ? ATLC : CTRL) + rotEnc('semana', d.semana) + '</span>' +
+        '<span class="etq" style="background:#fff">' + (d.local === 'acampamento' ? ponto(ACAMP) : '') + rotEnc('local', d.local) + '</span>' +
+        '<span class="etq" style="background:#fff">' + u('q_registro') + ': ' + d.quem.map(u).join(', ') + '</span></p></li>';
+    }).join('') : '<li class="trecho">' + u('e_nada') + '</li>';
+    paginar('e-pag', estado.pagEnc, pags);
   }
 
   /* ── Início ────────────────────────────────────────────────────────────── */
@@ -751,9 +813,11 @@
   if (!A) {
     S.aoTrocarIdioma(function () { el('erro-dados').innerHTML = '<p class="nota">' + u('erro') + '</p>'; });
   } else {
-    ligarTrechos();
+    ligarExplorador({ form: 'filtros', q: 'f-q', limpar: 't-limpar', conta: 't-conta', pagina: 't-pag', pag: 'pag', listar: listar });
+    ligarExplorador({ form: 'e-filtros', q: 'e-q', limpar: 'e-limpar', conta: 'e-conta', pagina: 'e-pag', pag: 'pagEnc', listar: listarEncontros });
+    el('tema-sel').addEventListener('change', function () { estado.tema = this.value; umTema(); });
     /* cada seção é registrada à parte: um problema em uma não impede as outras */
-    [geral, grade, temas, destinatarios, etapas, tom, programacao, executivo, congresso, mensagens, orcamento, comparacao, normas, validacao, baixar, achados, filtrosTrechos].forEach(S.aoTrocarIdioma);
+    [geral, grade, temas, destinatarios, etapas, tom, programacao, executivo, congresso, mensagens, orcamento, comparacao, normas, validacao, baixar, achados, filtrosTrechos, filtrosEncontros].forEach(S.aoTrocarIdioma);
     if (estreita.addEventListener) estreita.addEventListener('change', function () { if (window.aoChart) window.aoChart(); });
     window.aoChart = function () { [umTema, tom, executivo, congresso, mensagens, orcamento].forEach(function (f) { f(); }); };
     if (window.chartEstado === 'espera') setTimeout(function () { if (window.chartEstado === 'espera') { window.chartEstado = 'falha'; window.aoChart(); } }, 8000);

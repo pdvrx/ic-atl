@@ -1,6 +1,6 @@
 {
  "meta": {
-  "atualizado": "2026-12-27",
+  "atualizado": "2027-01-02",
   "totais": {
    "edicoes": 23,
    "documentos": 32,
@@ -114,6 +114,10 @@
    "demais": {
     "pt": "Demais temas",
     "en": "Other themes"
+   },
+   "outro_tema": {
+    "pt": "Outro tema",
+    "en": "Other theme"
    }
   },
   "destinatario": {
@@ -4025,6 +4029,21 @@
    "kappa": 0.98,
    "ic_inf": 0.95,
    "ic_sup": 1.0
+  },
+  {
+   "banco": "B7",
+   "banco_nome": {
+    "pt": "Agenda do executivo",
+    "en": "Executive calendars"
+   },
+   "variavel": {
+    "pt": "Tema principal do compromisso",
+    "en": "Main theme of the appointment"
+   },
+   "n": 200,
+   "kappa": 0.83,
+   "ic_inf": 0.76,
+   "ic_sup": 0.89
   },
   {
    "banco": "B7",

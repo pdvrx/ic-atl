@@ -24,7 +24,7 @@ Site com os dados da pesquisa sobre o Acampamento Terra Livre (ATL) e a sua rela
 | Encontros com o executivo | 503 | Só órgãos federais, na semana do ATL e na semana comum, em 2019 e de 2022 a 2026. |
 | Atividades do Congresso | 282 | 102 entram nos gráficos: interlocução com o movimento e deliberação de normas. |
 | Parágrafos das Mensagens | 1.281 | Sobre povos indígenas, nas Mensagens presidenciais de 2005 a 2026. |
-| Normas | 64 | 38 delas combatidas pelo ATL. |
+| Normas | 63 | 37 delas combatidas pelo ATL. |
 
 ## 3. Fontes
 
@@ -56,13 +56,15 @@ Para ver no computador, baixe o repositório e abra `index.html`. Sem internet, 
 
 | Campo | Significado |
 |---|---|
-| `tema`, `temas` | Tema principal do trecho e todos os temas presentes nele. |
+| `tema`, `temas` | Tema principal do trecho ou do encontro e todos os temas presentes nele. Nos encontros, sem tema quer dizer que o registro não diz o assunto. |
 | `destinatario` | A quem o trecho se dirige: executivo, Legislativo, Judiciário, entre outros. |
 | `etapa` | Etapa da política pública: agenda, formulação e decisão, implementação ou avaliação. |
 | `tom` | Reivindicativo, confrontacional ou cooperativo. |
 | `tipo_evento`, `finalidade` | Tipo e finalidade de cada atividade da programação. |
 | `semana` | `atl`: de três dias antes a três dias depois da edição. `controle`: período próximo, sem ATL, para comparação. |
 | `local` | Se o encontro foi no acampamento ou fora dele. |
+| `assunto`, `pauta` | Texto do encontro na agenda pública. Os nomes de pessoas foram retirados. |
+| `quem` | Quem o registro cita: organização indígena (`org`), povo, comunidade ou liderança (`povo`), ou ninguém (`nao_diz`). |
 | `relacao` | No Congresso: interlocução com o movimento ou deliberação de norma. |
 | `grupo` | Situação atual da norma. |
 | `proposta`, `pago` | Orçamento proposto pelo governo e valor pago, em milhões de reais de 2026. |
